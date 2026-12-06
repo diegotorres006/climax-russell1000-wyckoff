@@ -1,0 +1,238 @@
+============================================================================================================
+          INFORME DIARIO DE MERCADO: CLÍMAX Y ABSORCIÓN INSTITUCIONAL (RUSSELL 1000)
+                  EXPERIMENTO EN VIVO: CARTERA A (1.5%) vs CARTERA B ÉLITE (10%)
+============================================================================================================
+ Fecha de Cierre Analizada: 2026-11-10 | Generado: 2026-11-11 09:16:03
+ Contexto Macro: SPY a $749.92 | Tendencia: ALCISTA (SPY > EMA200) | Caída SPY 20d: -3.61%
+ Acciones Escaneadas: 982 de 1,000 acciones comunes de EE.UU.
+============================================================================================================
+
+============================================================================================================
+        DUELO DE CARTERAS EN VIVO (DESDE 2026-11-03): DIVERSIFICADA (A) vs FRANCOTIRADOR ÉLITE (B)
+============================================================================================================
+ MÉTRICA DE RENDIMIENTO             | CARTERA A (Estándar 1.5% Riesgo) | CARTERA B (Élite 10% Riesgo / Top 10)
+------------------------------------------------------------------------------------------------------------
+ Capital Inicial                    | $                     10,000.00 | $                      10,000.00
+ Equidad Neta Actual                | $                     10,276.63 | $                      10,616.50
+ Rendimiento Acumulado (%)          |                          +2.77% |                           +6.16%
+ PnL Realizado (Cerrado)            | $                       -393.79 | $                         +63.56
+ PnL Flotante (Abierto)             | $                       +687.48 | $                        +560.48
+ Capital Invertido / Apalancamiento | $         20,509.17 (2.00x / 2x) | $          13,136.00 (1.24x / 2x)
+ Posiciones Abiertas Hoy            |                       13 acciones |                         3 acciones
+ Trades Cerrados (Ganados / Perd.)  |              6 (1G / 5P) |               0 (0G / 0P)
+ Máximo Drawdown Registrado         |                          -4.91% |                           -0.02%
+------------------------------------------------------------------------------------------------------------
+ >> LÍDER ACTUAL DEL EXPERIMENTO: CARTERA B (ÉLITE 10%) (Ventaja B vs A: $+339.86 USD / +3.40%)
+============================================================================================================
+
+============================================================================================================
+  CARTERA B (FRANCOTIRADOR ÉLITE TOP 10 - RIESGO 10% / PARÁMETROS ESTRICTOS)
+============================================================================================================
+ Capital Inicial: $10,000.00  |  Equidad Neta: $10,616.50  |  Rendimiento: +6.16%
+ Balance de Efectivo: -$2,519.50 (Deuda de Margen)  |  Capital Invertido: $13,136.00  |  Apalancamiento: 1.24x / 2.0x
+ PnL Realizado: $+63.56  |  PnL Flotante: $+560.48  |  Máximo Drawdown: -0.02%
+ Operaciones Cerradas: 0  (Ganadas: 0 | Perdidas: 0)
+------------------------------------------------------------------------------------------------------------
+TICKER  EMPRESA                ACCIONES  VALOR ($)   ENTRADA   ACTUAL    STOP LOSS  TP1       TP2       PNL FLOTANTE
+------------------------------------------------------------------------------------------------------------
+TMUS    T-Mobile US Inc. Commo 32        $5,410.56   $154.41   $169.08   $140.69    $174.99   $195.57   $+469.44 ( +9.5%)
+T       AT&T Inc.              232       $5,090.08   $21.83    $21.94    $20.16     $24.33    $26.84    $ +25.52 ( +0.5%)
+BAC     Bank of America Corpor 52        $2,635.36   $49.42    $50.68    $49.42     $50.72    $52.01    $ +65.52 ( +2.5%)
+============================================================================================================
+
+============================================================================================================
+  CARTERA A (DIVERSIFICADA ESTÁNDAR - RIESGO 1.5% / MÁS ACCIONES)
+============================================================================================================
+ Capital Inicial: $10,000.00  |  Equidad Neta: $10,276.63  |  Rendimiento: +2.77%
+ Balance de Efectivo: -$10,232.54 (Deuda de Margen)  |  Capital Invertido: $20,509.17  |  Apalancamiento: 2.00x / 2.0x
+ PnL Realizado: $-393.79  |  PnL Flotante: $+687.48  |  Máximo Drawdown: -4.91%
+ Operaciones Cerradas: 6  (Ganadas: 1 | Perdidas: 5)
+------------------------------------------------------------------------------------------------------------
+TICKER  EMPRESA                ACCIONES  VALOR ($)   ENTRADA   ACTUAL    STOP LOSS  TP1       TP2       PNL FLOTANTE
+------------------------------------------------------------------------------------------------------------
+WYNN    Wynn Resorts Limited C 18        $1,571.40   $77.58    $87.30    $69.49     $89.73    $101.88   $+174.87 (+12.5%)
+FWONK   Liberty Media Corporat 16        $1,743.04   $95.82    $108.94   $86.53     $109.76   $123.70   $+209.92 (+13.7%)
+CRS     Carpenter Technology C 4         $1,189.48   $297.40   $297.37   $262.71    $349.45   $401.50   $  -0.14 ( -0.0%)
+BX      Blackstone Inc. Common 9         $1,102.77   $117.97   $122.53   $102.37    $141.38   $164.78   $ +41.04 ( +3.9%)
+SF      Stifel Financial Corpo 34        $2,486.08   $68.88    $73.12    $64.49     $75.47    $82.06    $+144.16 ( +6.2%)
+CHRW    C.H. Robinson Worldwid 13        $1,676.87   $130.60   $128.99   $119.37    $147.46   $164.32   $ -20.99 ( -1.2%)
+FCFS    FirstCash Holdings Inc 7         $1,284.01   $187.55   $183.43   $166.74    $218.76   $249.97   $ -28.84 ( -2.2%)
+BA      Boeing Company (The) C 13        $2,253.94   $172.50   $173.38   $161.88    $188.44   $204.37   $ +11.44 ( +0.5%)
+MDB     MongoDB Inc. Class A C 4         $1,327.92   $304.59   $331.98   $304.59    $333.46   $362.34   $+109.56 ( +9.0%)
+CTVA    Corteva Inc. Common St 140       $1,703.80   $12.04    $12.17    $11.01     $13.59    $15.14    $ +18.20 ( +1.1%)
+BAC     Bank of America Corpor 25        $1,267.00   $49.42    $50.68    $49.42     $50.72    $52.01    $ +31.50 ( +2.5%)
+GGG     Graco Inc. Common Stoc 27        $1,881.90   $69.82    $69.70    $64.57     $77.70    $85.57    $  -3.24 ( -0.2%)
+SNEX    StoneX Group Inc. Comm 18        $1,020.96   $56.72    $56.72    $51.19     $65.02    $73.32    $  +0.00 ( +0.0%)
+============================================================================================================
+  [+] NUEVAS COMPRAS EN CARTERA A HOY (1 operaciones):
+      -> SNEX: 18 acciones a $56.72 ($1,020.96) | Stop: $51.19 | Setup: Wyckoff Spring (Sacudida y Recuperación)
+============================================================================================================
+  [-] OPERACIONES CERRADAS EN CARTERA A HOY (1 salidas):
+      -> MDB: Salida por TP1_PARCIAL | PnL: $+85.67
+============================================================================================================
+
+============================================================================================================
+ [*] SECCIÓN 2: SEÑALES DE COMPRA CONFIRMADAS HOY (FASE 2: RE-TEST CON VOLUMEN SECO)
+============================================================================================================
+ CLASIFICACIÓN DE SEÑALES:
+   [★ ÉLITE - CARTERA B]: Cumple las 6+1 reglas estrictas (Caída 52s <= -20%, Rally >= 6%, Vol 15-38%,
+                          Cierre >= Suelo, Undercut >= -6%, Div RSI >= +3). Win Rate Neto 50.7% | PF 1.46.
+   [ESTÁNDAR - CARTERA A]: Cumple Re-Test Wyckoff general (Vol <= 50%, Dist -3.5% a +4.8%).
+------------------------------------------------------------------------------------------------------------
+NIVEL       TICKER EMPRESA              PRECIO    SUELO     DIST    VOL    RALLY   RSI+   STOP LOSS  TP1       TP2      
+------------------------------------------------------------------------------------------------------------
+★ ÉLITE B   BAC    Bank of America Corp $50.68    $49.26     +2.9%   19%    +7.7%  +20.4  $48.55     $53.88    $57.08   
+ESTÁNDAR A  MDB    MongoDB Inc. Class A $331.98   $321.00    +3.4%   13%   +28.2%  +5.8  $285.83    $401.21   $470.44  
+ESTÁNDAR A  BA     Boeing Company (The) $173.38   $167.41    +3.6%   13%    +7.0%  +13.8  $161.67    $190.94   $208.50  
+ESTÁNDAR A  CTVA   Corteva Inc. Common  $12.17    $11.87     +2.5%   15%   +23.2%  +2.9  $11.01     $13.92    $15.66   
+ESTÁNDAR A  RDDT   Reddit Inc. Class A  $98.67    $89.28    +10.5%   16%   +17.1%  +13.5  $84.66     $119.68   $140.70  
+ESTÁNDAR A  GOOGL  Alphabet Inc. Class  $287.38   $280.36    +2.5%   20%    +5.8%  +10.2  $271.22    $311.63   $335.87  
+ESTÁNDAR A  FCFS   FirstCash Holdings I $183.43   $180.00    +1.9%   23%   +11.7%  +14.5  $166.60    $208.68   $233.93  
+ESTÁNDAR A  GGG    Graco Inc. Common St $69.70    $67.74     +2.9%   25%    +4.4%  +14.8  $64.58     $77.38    $85.06   
+ESTÁNDAR A  TTMI   TTM Technologies Inc $72.23    $71.71     +0.7%   25%   +28.4%  +10.4  $54.05     $99.50    $126.76  
+ESTÁNDAR A  T      AT&T Inc.            $21.94    $21.96     -0.1%   26%    +8.6%  +18.3  $20.19     $24.56    $27.18   
+ESTÁNDAR A  CHRW   C.H. Robinson Worldw $128.99   $133.31    -3.2%   26%    +9.8%  +7.6  $119.28    $143.56   $158.12  
+ESTÁNDAR A  SNEX   StoneX Group Inc. Co $56.72    $54.39     +4.3%   27%    +6.5%  +18.2  $51.19     $65.02    $73.32   
+ESTÁNDAR A  DXCM   DexCom Inc. Common S $79.92    $77.11     +3.6%   29%   +17.0%  +11.5  $74.91     $87.43    $94.94   
+ESTÁNDAR A  RMBS   Rambus Inc. Common S $80.76    $83.50     -3.3%   30%   +12.4%  -1.0  $64.77     $104.75   $128.73  
+ESTÁNDAR A  AIT    Applied Industrial T $298.92   $292.81    +2.1%   30%    +6.4%  +11.7  $272.71    $338.24   $377.56  
+ESTÁNDAR A  CRS    Carpenter Technology $297.37   $284.27    +4.6%   31%    +8.2%  +26.2  $258.31    $355.96   $414.54  
+ESTÁNDAR A  META   Meta Platforms Inc.  $641.39   $639.69    +0.3%   32%    +1.3%  +9.7  $571.85    $745.70   $850.00  
+ESTÁNDAR A  FTNT   Fortinet Inc. Common $123.57   $127.40    -3.0%   32%    +8.9%  +0.3  $113.75    $138.30   $153.04  
+ESTÁNDAR A  MGY    Magnolia Oil & Gas C $22.97    $23.77     -3.4%   33%   +13.3%  -3.2  $21.42     $25.29    $27.61   
+ESTÁNDAR A  MTZ    MasTec Inc. Common S $180.84   $169.00    +7.0%   34%   +20.4%  +4.8  $140.31    $241.63   $302.42  
+ESTÁNDAR A  SCHW   Charles Schwab Corpo $93.03    $91.38     +1.8%   35%    +4.3%  +17.4  $86.43     $102.93   $112.84  
+ESTÁNDAR A  HPQ    HP Inc. Common Stock $28.42    $26.96     +5.4%   36%   +14.4%  +2.1  $26.12     $31.87    $35.33   
+ESTÁNDAR A  BE     Bloom Energy Corpora $185.42   $189.00    -1.9%   37%   +22.6%  +7.6  $144.78    $246.39   $307.35  
+ESTÁNDAR A  SNX    TD SYNNEX Corporatio $232.50   $227.12    +2.4%   37%    +4.5%  +7.8  $209.24    $267.39   $302.28  
+ESTÁNDAR A  COIN   Coinbase Global Inc. $132.13   $136.89    -3.5%   37%   +12.0%  +0.9  $124.43    $143.68   $155.23  
+ESTÁNDAR A  BWA    BorgWarner Inc. Comm $50.45    $51.37     -1.8%   38%    +3.1%  +7.0  $46.32     $56.65    $62.85   
+ESTÁNDAR A  FR     First Industrial Rea $54.96    $55.02     -0.1%   38%    +1.8%  +13.1  $52.59     $58.51    $62.06   
+ESTÁNDAR A  ALGM   Allegro MicroSystems $30.70    $30.62     +0.2%   39%   +16.3%  +8.3  $24.56     $39.92    $49.13   
+ESTÁNDAR A  TEX    Terex Corporation Co $57.05    $53.10     +7.4%   40%   +11.9%  +26.8  $47.41     $71.51    $85.98   
+ESTÁNDAR A  WCC    WESCO International  $316.70   $313.64    +1.0%   40%   +17.7%  +8.7  $273.99    $380.76   $444.82  
+ESTÁNDAR A  QCOM   QUALCOMM Incorporate $173.53   $161.72    +7.3%   40%    +9.0%  +11.0  $143.37    $218.78   $264.02  
+ESTÁNDAR A  PLXS   Plexus Corp. Common  $205.18   $212.34    -3.4%   46%    +3.7%  +4.1  $179.74    $243.34   $281.50  
+ESTÁNDAR A  FIX    Comfort Systems USA  $1105.93  $1111.11   -0.5%   47%   +24.7%  +16.5  $891.67    $1427.33  $1748.73 
+ESTÁNDAR A  AMAT   Applied Materials In $372.53   $375.16    -0.7%   49%   +13.7%  +16.6  $304.04    $475.26   $577.99  
+ESTÁNDAR A  NLY    Annaly Capital Manag $18.72    $18.87     -0.8%   49%    +2.4%  +31.7  $17.49     $20.57    $22.42   
+
+============================================================================================================
+ [!] SECCIÓN 3: EN OBSERVACIÓN / CAPITULACIÓN RECIENTE (FASE 1: HACE 0 A 4 DÍAS)
+============================================================================================================
+ ADVERTENCIA CRÍTICA: NO COMPRAR ESTAS ACCIONES HOY. Tasa de Stop Loss histórica: 73.9%.
+------------------------------------------------------------------------------------------------------------
+TICKER EMPRESA                  SECTOR             PRECIO    FECHA CLÍMAX   CAÍDA 20D  VOL CLÍMAX  RSI 14 
+------------------------------------------------------------------------------------------------------------
+CVI    CVR Energy Inc. Common S Energy             $38.71    Hace 4d         -25.0%     15.7x       28.7
+IONS   Ionis Pharmaceuticals In Health Care        $28.19    Hace 1d         -29.0%      7.2x       20.0
+UNM    Unum Group Common Stock  Finance            $81.24    Hace 4d         -19.3%      6.4x       19.9
+FIS    Fidelity National Inform Consumer Discretio $28.31    Hace 4d         -12.0%      6.1x       31.9
+MOD    Modine Manufacturing Com Consumer Discretio $103.07   Hace 4d         -48.0%      6.1x       22.1
+MDGL   Madrigal Pharmaceuticals Health Care        $432.60   Hace 4d         -17.9%      5.8x       24.0
+AXON   Axon Enterprise Inc. Com Industrials        $302.54   Hace 2d         -26.0%      5.0x       23.9
+ARWR   Arrowhead Pharmaceutical Health Care        $49.00    Hace 1d         -18.9%      5.0x       25.3
+HIMS   Hims & Hers Health Inc.  Health Care        $19.13    Hace 1d         -25.1%      4.9x       36.3
+CYTK   Cytokinetics Incorporate Health Care        $56.18    Hace 3d         -10.4%      4.4x       29.7
+DDOG   Datadog Inc. Class A Com Technology         $178.40   Hace 4d         -30.4%      4.0x       28.7
+AAON   AAON Inc. Common Stock   Industrials        $75.01    Hace 4d         -33.1%      4.0x       27.9
+NOVT   Novanta Inc. Common Stoc Miscellaneous      $123.71   HOY MISMO       -15.0%      3.9x       37.9
+TPL    Texas Pacific Land Corpo Energy             $274.63   Hace 4d         -16.8%      3.9x       25.6
+TRMB   Trimble Inc. Common Stoc Industrials        $54.75    Hace 4d          -9.7%      3.9x       31.8
+MCHP   Microchip Technology Inc Technology         $60.33    Hace 3d         -14.1%      3.8x       32.6
+STRL   Sterling Infrastructure  Industrials        $289.56   Hace 4d         -46.9%      3.7x       26.0
+IBRX   ImmunityBio Inc. Common  Health Care        $6.74     Hace 1d         -29.7%      3.6x       38.6
+QCOM   QUALCOMM Incorporated Co Technology         $173.53   Hace 3d         -10.9%      3.5x       37.5
+SNDK   Sandisk Corporation Comm Technology         $859.99   Hace 3d         -49.9%      3.4x       24.1
+NTRA   Natera Inc. Common Stock Health Care        $311.98   Hace 2d         -22.5%      3.4x       28.5
+NRG    NRG Energy Inc. Common S Utilities          $97.11    Hace 4d         -23.0%      3.3x       30.2
+ADI    Analog Devices Inc. Comm Technology         $393.30   Hace 3d         -11.1%      3.2x       35.0
+VST    Vistra Corp. Common Stoc Utilities          $131.18   Hace 4d         -27.8%      3.2x       32.5
+ROK    Rockwell Automation Inc. Industrials        $397.16   Hace 3d         -12.2%      3.1x       30.0
+BROS   Dutch Bros Inc. Class A  Consumer Discretio $35.29    Hace 3d         -13.1%      3.1x       31.1
+VIAV   Viavi Solutions Inc. Com Technology         $31.01    Hace 4d         -36.5%      3.1x       37.4
+MCY    Mercury General Corporat Finance            $84.21    Hace 4d         -13.1%      3.1x       26.7
+ORCL   Oracle Corporation Commo Technology         $117.98   Hace 4d         -13.5%      3.0x       42.8
+NVDA   NVIDIA Corporation Commo Technology         $168.89   Hace 3d         -21.2%      3.0x       25.4
+MP     MP Materials Corp. Commo Basic Materials    $36.46    Hace 3d         -26.9%      2.9x       27.7
+MTSI   MACOM Technology Solutio Technology         $226.48   Hace 3d         -40.9%      2.9x       30.7
+MU     Micron Technology Inc. C Technology         $725.11   Hace 3d         -36.6%      2.9x       27.1
+FIX    Comfort Systems USA Inc. Industrials        $1105.93  Hace 4d         -37.3%      2.9x       31.0
+TER    Teradyne Inc. Common Sto Industrials        $245.40   Hace 3d         -46.6%      2.9x       22.2
+ENTG   Entegris Inc. Common Sto Industrials        $138.57   Hace 3d         -23.0%      2.9x       36.0
+CAI    Caris Life Sciences Inc. Health Care        $24.43    Hace 2d         -15.1%      2.9x       34.7
+ANET   Arista Networks Inc. Com Telecommunications $185.02   Hace 4d         -17.3%      2.9x       45.1
+SEI    Solaris Energy Infrastru Consumer Discretio $61.87    Hace 4d         -24.6%      2.9x       41.1
+SM     SM Energy Company Common Energy             $29.52    Hace 4d         -11.9%      2.8x       29.1
+FROG   JFrog Ltd. Ordinary Shar Technology         $103.55   Hace 3d         -23.3%      2.8x       32.4
+FIG    Figma Inc. Class A Commo Technology         $18.63    Hace 3d         -18.5%      2.8x       34.4
+HUBS   HubSpot Inc. Common Stoc Technology         $196.99   Hace 3d         -11.6%      2.8x       35.3
+MPWR   Monolithic Power Systems Technology         $1357.60  Hace 3d         -17.4%      2.8x       39.4
+ALAB   Astera Labs Inc. Common  Technology         $216.18   Hace 3d         -48.3%      2.7x       25.1
+KLAC   KLA Corporation Common S Technology         $152.99   Hace 3d         -34.0%      2.7x       28.0
+LRCX   Lam Research Corporation Technology         $222.39   Hace 3d         -42.2%      2.7x       22.6
+CMI    Cummins Inc. Common Stoc Industrials        $454.18   Hace 3d         -13.8%      2.7x       22.9
+NET    Cloudflare Inc. Class A  Technology         $305.80   Hace 3d         -28.5%      2.6x       29.4
+MRVL   Marvell Technology Inc.  Technology         $154.39   Hace 3d         -51.4%      2.6x       22.6
+PWR    Quanta Services Inc. Com Industrials        $583.14   Hace 4d         -17.2%      2.6x       42.3
+VRT    Vertiv Holdings LLC Clas Technology         $194.22   Hace 3d         -27.5%      2.5x       34.1
+ON     ON Semiconductor Corpora Technology         $69.61    Hace 3d         -20.7%      2.5x       33.6
+FCX    Freeport-McMoRan Inc. Co Basic Materials    $60.31    Hace 3d         -18.4%      2.5x       25.7
+AVGO   Broadcom Inc. Common Sto Technology         $331.98   Hace 3d         -19.1%      2.5x       31.5
+ARW    Arrow Electronics Inc. C Technology         $194.14   Hace 3d         -21.9%      2.5x       27.3
+AFRM   Affirm Holdings Inc. Cla Finance            $65.95    Hace 2d         -15.6%      2.5x       41.5
+SITM   SiTime Corporation Commo Technology         $444.45   Hace 4d         -39.4%      2.4x       31.8
+NPO    Enpro Inc. Common Stock  Industrials        $274.88   Hace 3d         -16.4%      2.4x       35.6
+FLR    Fluor Corporation Common Industrials        $50.44    Hace 3d         -11.8%      2.4x       39.7
+MKSI   MKS Inc. Common Stock    Industrials        $213.47   Hace 3d         -32.1%      2.4x       29.0
+POWL   Powell Industries Inc. C Energy             $138.21   Hace 3d         -33.9%      2.4x       28.6
+AVT    Avnet Inc. Common Stock  Technology         $85.10    Hace 4d         -16.4%      2.4x       38.1
+PANW   Palo Alto Networks Inc.  Technology         $326.36   Hace 3d         -21.0%      2.4x       33.0
+SMCI   Super Micro Computer Inc Technology         $27.79    Hace 4d         -34.1%      2.4x       35.1
+NWS    News Corporation Class B Consumer Discretio $29.81    Hace 3d          -9.2%      2.3x       32.4
+IBKR   Interactive Brokers Grou Finance            $77.59    Hace 3d         -15.9%      2.3x       32.3
+AMD    Advanced Micro Devices I Technology         $515.21   Hace 4d         -24.3%      2.3x       39.5
+AAOI   Applied Optoelectronics  Technology         $48.32    Hace 3d         -55.7%      2.3x       27.1
+BE     Bloom Energy Corporation Energy             $185.42   Hace 3d         -38.6%      2.3x       33.7
+SANM   Sanmina Corporation Comm Technology         $155.43   Hace 3d         -38.1%      2.3x       26.9
+GRAL   GRAIL Inc. Common Stock  Health Care        $124.74   Hace 3d         -10.2%      2.3x       43.6
+CGNX   Cognex Corporation Commo Industrials        $50.80    Hace 4d         -13.3%      2.3x       39.0
+AIT    Applied Industrial Techn Consumer Discretio $298.92   Hace 4d         -10.8%      2.2x       37.2
+CSCO   Cisco Systems Inc. Commo Telecommunications $98.15    Hace 3d         -16.7%      2.2x       30.3
+DOCN   DigitalOcean Holdings In Technology         $79.52    Hace 3d         -42.9%      2.2x       25.5
+AMAT   Applied Materials Inc. C Technology         $372.53   Hace 3d         -37.3%      2.2x       25.9
+KEX    Kirby Corporation Common Consumer Discretio $124.16   Hace 3d         -13.5%      2.2x       29.4
+RAL    Ralliant Corporation Com Industrials        $69.93    Hace 3d         -12.6%      2.2x       38.9
+JBL    Jabil Inc. Common Stock  Technology         $249.82   Hace 3d         -21.0%      2.2x       29.6
+BKR    Baker Hughes Company Cla Consumer Discretio $47.77    Hace 3d         -18.3%      2.2x       26.9
+CORT   Corcept Therapeutics Inc Health Care        $73.35    Hace 4d         -33.8%      2.2x       23.8
+AEIS   Advanced Energy Industri Technology         $221.69   Hace 3d         -34.7%      2.2x       31.2
+MXL    MaxLinear Inc. Common St Technology         $53.83    Hace 3d         -52.7%      2.2x       29.2
+KTOS   Kratos Defense & Securit Industrials        $36.72    Hace 3d         -20.4%      2.2x       28.9
+GLW    Corning Incorporated Com Industrials        $112.13   Hace 3d         -32.3%      2.2x       26.9
+COHR   Coherent Corp. Common St Technology         $214.66   Hace 3d         -43.9%      2.2x       28.4
+GFS    GlobalFoundries Inc. Ord Technology         $40.62    Hace 3d         -26.3%      2.1x       28.3
+HUBB   Hubbell Inc Common Stock Technology         $437.79   Hace 3d         -11.9%      2.1x       36.5
+BWXT   BWX Technologies Inc. Co Industrials        $126.64   Hace 4d         -14.2%      2.1x       32.7
+WDC    Western Digital Corporat Technology         $289.20   Hace 3d         -32.0%      2.1x       28.8
+IESC   IES Holdings Inc. Common Industrials        $172.43   Hace 4d         -45.3%      2.1x       19.6
+CEG    Constellation Energy Cor Utilities          $267.76   Hace 3d         -15.9%      2.1x       36.7
+HUT    Hut 8 Corp. Common Stock Finance            $56.77    Hace 4d         -45.2%      2.1x       32.4
+TKR    Timken Company (The) Com Industrials        $109.19   Hace 3d         -12.6%      2.1x       31.0
+INTC   Intel Corporation Common Technology         $58.13    Hace 3d         -51.2%      2.1x       20.6
+CLH    Clean Harbors Inc. Commo Industrials        $290.04   Hace 4d          -8.7%      2.1x       21.0
+EME    EMCOR Group Inc. Common  Industrials        $645.39   Hace 4d         -18.5%      2.1x       34.2
+GLXY   Galaxy Digital Inc. Clas Finance            $14.11    Hace 4d         -34.7%      2.0x       37.3
+DELL   Dell Technologies Inc. C Technology         $334.38   Hace 3d         -44.8%      2.0x       26.1
+VLO    Valero Energy Corporatio Energy             $350.71   Hace 4d         -13.9%      2.0x       35.7
+AVAV   AeroVironment Inc. Commo Industrials        $123.50   Hace 4d         -18.5%      2.0x       33.3
+ONTO   Onto Innovation Inc. Com Industrials        $197.51   Hace 3d         -46.7%      2.0x       26.3
+MTZ    MasTec Inc. Common Stock Industrials        $180.84   Hace 4d         -25.0%      2.0x       34.2
+WULF   TeraWulf Inc. Common Sto Finance            $12.56    Hace 3d         -26.2%      2.0x       36.9
+TLN    Talen Energy Corporation Utilities          $361.18   Hace 4d         -13.6%      2.0x       44.9
+AKAM   Akamai Technologies Inc. Consumer Discretio $83.71    Hace 2d         -22.3%      2.0x       36.5
+GEV    GE Vernova Inc. Common S Technology         $797.04   Hace 4d         -16.4%      2.0x       40.3
+
+============================================================================================================
+ Fin del reporte. Archivo guardado en: C:\cTraderLogs\PROYECTO_CLIMAX_RUSSELL1000\04_SCANNER\REPORTES\REPORTE_RUSSELL1000_2026-11-10.txt
+============================================================================================================

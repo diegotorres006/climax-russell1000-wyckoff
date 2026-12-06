@@ -1,0 +1,265 @@
+============================================================================================================
+          INFORME DIARIO DE MERCADO: CLÍMAX Y ABSORCIÓN INSTITUCIONAL (RUSSELL 1000)
+                         SISTEMA CUANTITATIVO WYCKOFF - V2.0 CALIBRADO
+============================================================================================================
+ Fecha de Análisis: 2026-11-04 | Generado: 2026-11-04 09:55:50
+ Contexto Macro: SPY a $766.49 | Tendencia: ALCISTA (SPY > EMA200) | Caída SPY 20d: -1.38%
+ Acciones Escaneadas: 981 de 1,000 acciones comunes de EE.UU.
+============================================================================================================
+
+============================================================================================================
+                  ESTADO DE CARTERA CUANTITATIVA 10K (SIMULADOR EN VIVO)
+============================================================================================================
+ Capital Inicial: $10,000.00  |  Equidad Neta: $10,212.92  |  Rendimiento: +2.13%
+ Balance de Efectivo: -$10,148.14 (Deuda de Margen)  |  Capital Invertido: $20,361.06  |  Apalancamiento: 1.99x / 2.0x
+ PnL Realizado: $+30.56  |  PnL Flotante: $+193.07  |  Máximo Drawdown: -0.10%
+ Operaciones Cerradas: 0  (Ganadas: 0 | Perdidas: 0)
+------------------------------------------------------------------------------------------------------------
+TICKER  EMPRESA                ACCIONES  ENTRADA   ACTUAL    STOP LOSS  TP1       TP2       PNL FLOTANTE ($ / %)
+------------------------------------------------------------------------------------------------------------
+POWL    Powell Industries Inc. 5         $164.56   $148.92   $137.90    $204.55   $244.53   $ -78.20 ( -9.5%)
+WYNN    Wynn Resorts Limited C 18        $77.58    $81.23    $69.49     $89.73    $101.88   $ +65.61 ( +4.7%)
+FWONK   Liberty Media Corporat 16        $95.82    $96.87    $86.53     $109.76   $123.70   $ +16.80 ( +1.1%)
+CRS     Carpenter Technology C 4         $297.40   $294.67   $262.71    $349.45   $401.50   $ -10.94 ( -0.9%)
+BX      Blackstone Inc. Common 9         $117.97   $123.07   $102.37    $141.38   $164.78   $ +45.90 ( +4.3%)
+AMAT    Applied Materials Inc. 6         $382.00   $378.88   $362.43    $411.36   $440.72   $ -18.75 ( -0.8%)
+FR      First Industrial Realt 45        $54.87    $55.22    $53.54     $56.87    $58.87    $ +15.75 ( +0.6%)
+LRCX    Lam Research Corporati 10        $231.47   $230.61   $217.05    $253.10   $274.73   $  -8.60 ( -0.4%)
+BAC     Bank of America Corpor 25        $49.51    $51.17    $49.51     $50.78    $52.05    $ +41.50 ( +3.4%)
+SF      Stifel Financial Corpo 34        $68.88    $72.00    $64.49     $75.47    $82.06    $+106.25 ( +4.5%)
+CHRW    C.H. Robinson Worldwid 13        $130.60   $131.97   $119.37    $147.46   $164.32   $ +17.75 ( +1.0%)
+MKSI    MKS Inc. Common Stock  9         $201.21   $201.21   $185.89    $224.21   $247.20   $  +0.00 ( +0.0%)
+============================================================================================================
+  [+] NUEVAS COMPRAS EJECUTADAS HOY (1 operaciones):
+      -> MKSI: 9 acciones a $201.21 ($1,810.93) | Stop: $185.89 | Setup: Wyckoff Spring (Sacudida y Recuperación)
+============================================================================================================
+  [-] OPERACIONES CERRADAS HOY (1 salidas):
+      -> BAC: Salida por TP1_PARCIAL | PnL: $+30.56
+============================================================================================================
+
+============================================================================================================
+ [*] SECCIÓN 2: SEÑALES DE COMPRA CONFIRMADAS (FASE 2: RE-TEST CON VOLUMEN SECO)
+============================================================================================================
+ DESCRIPCIÓN: Acciones que tuvieron capitulación institucional hace 7 a 30 días, construyeron
+ una base sólida respetando el suelo, y hoy registran SECADO DE VOLUMEN (oferta retirada).
+ VENTAJA HISTÓRICA COMPROBADA: Win Rate del 38%-50% | Profit Factor 1.34-1.47 | Drawdown -7.3%.
+------------------------------------------------------------------------------------------------------------
+TICKER EMPRESA                PRECIO    SUELO     DIST    VOL SECO  STOP LOSS  RIESGO   TP1 (1.5R)  TP2 (3R)  
+------------------------------------------------------------------------------------------------------------
+META   Meta Platforms Inc. Cl $631.20   $639.69    -1.3%    16%     $595.34      5.7%   $684.99     $738.78   
+BAC    Bank of America Corpor $51.17    $49.26     +3.9%     5%     $48.62       5.0%   $54.98      $58.79    
+AMAT   Applied Materials Inc. $378.88   $375.16    +1.0%     8%     $359.43      5.1%   $408.04     $437.21   
+LRCX   Lam Research Corporati $230.61   $227.68    +1.3%     7%     $217.20      5.8%   $250.73     $270.84   
+GEV    GE Vernova Inc. Common $846.29   $812.78    +4.1%    23%     $769.73      9.0%   $961.14     $1075.98  
+SCHW   Charles Schwab Corpora $91.00    $91.38     -0.4%     4%     $86.49       5.0%   $97.76      $104.52   
+T      AT&T Inc.              $21.73    $21.96     -1.0%     3%     $20.16       7.2%   $24.09      $26.45    
+FIX    Comfort Systems USA In $1109.49  $1111.11   -0.1%    21%     $1015.33     8.5%   $1250.74    $1391.99  
+VG     Venture Global Inc. Cl $12.26    $11.76     +4.2%     9%     $11.36       7.3%   $13.59      $14.93    
+MDB    MongoDB Inc. Class A C $329.54   $321.00    +2.7%     2%     $309.37      6.1%   $359.79     $390.05   
+FWONK  Liberty Media Corporat $96.87    $93.17     +4.0%     3%     $86.53      10.7%   $112.38     $127.89   
+WCC    WESCO International In $321.00   $313.64    +2.3%     4%     $303.93      5.3%   $346.60     $372.21   
+CHRW   C.H. Robinson Worldwid $131.97   $133.31    -1.0%     1%     $119.26      9.6%   $151.03     $170.09   
+NLY    Annaly Capital Managem $18.65    $18.87     -1.2%     5%     $17.48       6.3%   $20.41      $22.16    
+CRS    Carpenter Technology C $294.67   $284.27    +3.7%     8%     $262.93     10.8%   $342.28     $389.89   
+MKSI   MKS Inc. Common Stock  $201.21   $193.21    +4.1%    10%     $185.89      7.6%   $224.21     $247.20   
+SF     Stifel Financial Corpo $72.00    $69.48     +3.6%     9%     $64.41      10.5%   $83.39      $94.78    
+AMKR   Amkor Technology Inc.  $37.30    $36.37     +2.6%     2%     $35.04       6.1%   $40.70      $44.09    
+RMBS   Rambus Inc. Common Sto $85.88    $83.50     +2.9%     2%     $79.26       7.7%   $95.81      $105.75   
+TTMI   TTM Technologies Inc.  $76.49    $73.56     +4.0%     4%     $69.23       9.5%   $87.38      $98.28    
+VIRT   Virtu Financial Inc. C $52.92    $53.60     -1.3%     1%     $51.42       2.8%   $55.16      $57.41    
+CTVA   Corteva Inc. Common St $11.77    $11.87     -0.9%     1%     $11.03       6.3%   $12.87      $13.97    
+FR     First Industrial Realt $55.22    $54.20     +1.9%     1%     $53.57       3.0%   $57.70      $60.18    
+MGY    Magnolia Oil & Gas Cor $24.02    $23.77     +1.1%     2%     $23.25       3.2%   $25.18      $26.33    
+MXL    MaxLinear Inc. Common  $60.93    $58.44     +4.3%     7%     $54.89       9.9%   $70.00      $79.06    
+POWL   Powell Industries Inc. $148.92   $149.25    -0.2%     5%     $137.98      7.3%   $165.33     $181.73   
+------------------------------------------------------------------------------------------------------------
+ DETALLE DE SETUPS Y PLAN OPERATIVO:
+  >> META (Meta Platforms Inc. Cl) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $639.69.
+     Comprar cerca de $631.20. Stop Loss INNEGOCIABLE en $595.34 (5.7% de riesgo).
+     Tomas de beneficio: TP1 a $684.99 | TP2 a $738.78. Salida máxima por tiempo: 40 sesiones.
+
+  >> BAC (Bank of America Corpor) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-14 (15 días atrás). Suelo en $49.26.
+     Comprar cerca de $51.17. Stop Loss INNEGOCIABLE en $48.62 (5.0% de riesgo).
+     Tomas de beneficio: TP1 a $54.98 | TP2 a $58.79. Salida máxima por tiempo: 40 sesiones.
+
+  >> AMAT (Applied Materials Inc.) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $375.16.
+     Comprar cerca de $378.88. Stop Loss INNEGOCIABLE en $359.43 (5.1% de riesgo).
+     Tomas de beneficio: TP1 a $408.04 | TP2 a $437.21. Salida máxima por tiempo: 40 sesiones.
+
+  >> LRCX (Lam Research Corporati) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $227.68.
+     Comprar cerca de $230.61. Stop Loss INNEGOCIABLE en $217.20 (5.8% de riesgo).
+     Tomas de beneficio: TP1 a $250.73 | TP2 a $270.84. Salida máxima por tiempo: 40 sesiones.
+
+  >> GEV (GE Vernova Inc. Common) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $812.78.
+     Comprar cerca de $846.29. Stop Loss INNEGOCIABLE en $769.73 (9.0% de riesgo).
+     Tomas de beneficio: TP1 a $961.14 | TP2 a $1075.98. Salida máxima por tiempo: 40 sesiones.
+
+  >> SCHW (Charles Schwab Corpora) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-10-15 (14 días atrás). Suelo en $91.38.
+     Comprar cerca de $91.00. Stop Loss INNEGOCIABLE en $86.49 (5.0% de riesgo).
+     Tomas de beneficio: TP1 a $97.76 | TP2 a $104.52. Salida máxima por tiempo: 40 sesiones.
+
+  >> T (AT&T Inc.) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-10-09 (18 días atrás). Suelo en $21.96.
+     Comprar cerca de $21.73. Stop Loss INNEGOCIABLE en $20.16 (7.2% de riesgo).
+     Tomas de beneficio: TP1 a $24.09 | TP2 a $26.45. Salida máxima por tiempo: 40 sesiones.
+
+  >> FIX (Comfort Systems USA In) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-10-23 (8 días atrás). Suelo en $1111.11.
+     Comprar cerca de $1109.49. Stop Loss INNEGOCIABLE en $1015.33 (8.5% de riesgo).
+     Tomas de beneficio: TP1 a $1250.74 | TP2 a $1391.99. Salida máxima por tiempo: 40 sesiones.
+
+  >> VG (Venture Global Inc. Cl) - Higher Low (Suelo Más Alto)
+     Clímax ocurrió el 2026-10-15 (14 días atrás). Suelo en $11.76.
+     Comprar cerca de $12.26. Stop Loss INNEGOCIABLE en $11.36 (7.3% de riesgo).
+     Tomas de beneficio: TP1 a $13.59 | TP2 a $14.93. Salida máxima por tiempo: 40 sesiones.
+
+  >> MDB (MongoDB Inc. Class A C) - Higher Low (Suelo Más Alto)
+     Clímax ocurrió el 2026-09-29 (26 días atrás). Suelo en $321.00.
+     Comprar cerca de $329.54. Stop Loss INNEGOCIABLE en $309.37 (6.1% de riesgo).
+     Tomas de beneficio: TP1 a $359.79 | TP2 a $390.05. Salida máxima por tiempo: 40 sesiones.
+
+  >> FWONK (Liberty Media Corporat) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-09-23 (30 días atrás). Suelo en $93.17.
+     Comprar cerca de $96.87. Stop Loss INNEGOCIABLE en $86.53 (10.7% de riesgo).
+     Tomas de beneficio: TP1 a $112.38 | TP2 a $127.89. Salida máxima por tiempo: 40 sesiones.
+
+  >> WCC (WESCO International In) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $313.64.
+     Comprar cerca de $321.00. Stop Loss INNEGOCIABLE en $303.93 (5.3% de riesgo).
+     Tomas de beneficio: TP1 a $346.60 | TP2 a $372.21. Salida máxima por tiempo: 40 sesiones.
+
+  >> CHRW (C.H. Robinson Worldwid) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-10-06 (21 días atrás). Suelo en $133.31.
+     Comprar cerca de $131.97. Stop Loss INNEGOCIABLE en $119.26 (9.6% de riesgo).
+     Tomas de beneficio: TP1 a $151.03 | TP2 a $170.09. Salida máxima por tiempo: 40 sesiones.
+
+  >> NLY (Annaly Capital Managem) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-09-30 (25 días atrás). Suelo en $18.87.
+     Comprar cerca de $18.65. Stop Loss INNEGOCIABLE en $17.48 (6.3% de riesgo).
+     Tomas de beneficio: TP1 a $20.41 | TP2 a $22.16. Salida máxima por tiempo: 40 sesiones.
+
+  >> CRS (Carpenter Technology C) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $284.27.
+     Comprar cerca de $294.67. Stop Loss INNEGOCIABLE en $262.93 (10.8% de riesgo).
+     Tomas de beneficio: TP1 a $342.28 | TP2 a $389.89. Salida máxima por tiempo: 40 sesiones.
+
+  >> MKSI (MKS Inc. Common Stock) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $193.21.
+     Comprar cerca de $201.21. Stop Loss INNEGOCIABLE en $185.89 (7.6% de riesgo).
+     Tomas de beneficio: TP1 a $224.21 | TP2 a $247.20. Salida máxima por tiempo: 40 sesiones.
+
+  >> SF (Stifel Financial Corpo) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-09-24 (29 días atrás). Suelo en $69.48.
+     Comprar cerca de $72.00. Stop Loss INNEGOCIABLE en $64.41 (10.5% de riesgo).
+     Tomas de beneficio: TP1 a $83.39 | TP2 a $94.78. Salida máxima por tiempo: 40 sesiones.
+
+  >> AMKR (Amkor Technology Inc. ) - Higher Low (Suelo Más Alto)
+     Clímax ocurrió el 2026-10-26 (7 días atrás). Suelo en $36.37.
+     Comprar cerca de $37.30. Stop Loss INNEGOCIABLE en $35.04 (6.1% de riesgo).
+     Tomas de beneficio: TP1 a $40.70 | TP2 a $44.09. Salida máxima por tiempo: 40 sesiones.
+
+  >> RMBS (Rambus Inc. Common Sto) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-26 (7 días atrás). Suelo en $83.50.
+     Comprar cerca de $85.88. Stop Loss INNEGOCIABLE en $79.26 (7.7% de riesgo).
+     Tomas de beneficio: TP1 a $95.81 | TP2 a $105.75. Salida máxima por tiempo: 40 sesiones.
+
+  >> TTMI (TTM Technologies Inc. ) - Higher Low (Suelo Más Alto)
+     Clímax ocurrió el 2026-10-23 (8 días atrás). Suelo en $73.56.
+     Comprar cerca de $76.49. Stop Loss INNEGOCIABLE en $69.23 (9.5% de riesgo).
+     Tomas de beneficio: TP1 a $87.38 | TP2 a $98.28. Salida máxima por tiempo: 40 sesiones.
+
+  >> VIRT (Virtu Financial Inc. C) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-09-30 (25 días atrás). Suelo en $53.60.
+     Comprar cerca de $52.92. Stop Loss INNEGOCIABLE en $51.42 (2.8% de riesgo).
+     Tomas de beneficio: TP1 a $55.16 | TP2 a $57.41. Salida máxima por tiempo: 40 sesiones.
+
+  >> CTVA (Corteva Inc. Common St) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-10-02 (23 días atrás). Suelo en $11.87.
+     Comprar cerca de $11.77. Stop Loss INNEGOCIABLE en $11.03 (6.3% de riesgo).
+     Tomas de beneficio: TP1 a $12.87 | TP2 a $13.97. Salida máxima por tiempo: 40 sesiones.
+
+  >> FR (First Industrial Realt) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-23 (8 días atrás). Suelo en $54.20.
+     Comprar cerca de $55.22. Stop Loss INNEGOCIABLE en $53.57 (3.0% de riesgo).
+     Tomas de beneficio: TP1 a $57.70 | TP2 a $60.18. Salida máxima por tiempo: 40 sesiones.
+
+  >> MGY (Magnolia Oil & Gas Cor) - Wyckoff Spring (Sacudida y Recuperación)
+     Clímax ocurrió el 2026-10-02 (23 días atrás). Suelo en $23.77.
+     Comprar cerca de $24.02. Stop Loss INNEGOCIABLE en $23.25 (3.2% de riesgo).
+     Tomas de beneficio: TP1 a $25.18 | TP2 a $26.33. Salida máxima por tiempo: 40 sesiones.
+
+  >> MXL (MaxLinear Inc. Common ) - Higher Low (Suelo Más Alto)
+     Clímax ocurrió el 2026-10-23 (8 días atrás). Suelo en $58.44.
+     Comprar cerca de $60.93. Stop Loss INNEGOCIABLE en $54.89 (9.9% de riesgo).
+     Tomas de beneficio: TP1 a $70.00 | TP2 a $79.06. Salida máxima por tiempo: 40 sesiones.
+
+  >> POWL (Powell Industries Inc.) - Prueba Exacta de Suelo
+     Clímax ocurrió el 2026-10-22 (9 días atrás). Suelo en $149.25.
+     Comprar cerca de $148.92. Stop Loss INNEGOCIABLE en $137.98 (7.3% de riesgo).
+     Tomas de beneficio: TP1 a $165.33 | TP2 a $181.73. Salida máxima por tiempo: 40 sesiones.
+
+
+============================================================================================================
+ [!] SECCIÓN 3: EN OBSERVACIÓN / CAPITULACIÓN RECIENTE (FASE 1: HACE 0 A 4 DÍAS)
+============================================================================================================
+ ADVERTENCIA CRÍTICA: NO COMPRAR ESTAS ACCIONES HOY. Tasa de Stop Loss histórica: 73.9%.
+ Son acciones en caída violenta con volumen clímax reciente. Deben dejarse digerir entre 7 y 30 días
+ hasta que aparezca el Re-Test con volumen seco.
+------------------------------------------------------------------------------------------------------------
+TICKER EMPRESA                  SECTOR             PRECIO    FECHA CLÍMAX   CAÍDA 20D  VOL CLÍMAX  RSI 14 
+------------------------------------------------------------------------------------------------------------
+ALNY   Alnylam Pharmaceuticals  Health Care        $160.78   Hace 4d         -24.7%      8.4x       24.0
+NOW    ServiceNow Inc. Common S Technology         $109.84   Hace 4d         -20.4%      6.1x       28.5
+CVI    CVR Energy Inc. Common S Energy             $46.53    HOY MISMO       -18.9%      5.5x       32.3
+GOOGL  Alphabet Inc. Class A Co Technology         $290.39   Hace 4d         -16.1%      5.5x       22.3
+INTC   Intel Corporation Common Technology         $59.10    Hace 3d         -44.9%      4.6x       25.1
+KRYS   Krystal Biotech Inc. Com Health Care        $304.08   Hace 2d         -11.6%      4.5x       34.8
+FTNT   Fortinet Inc. Common Sto Technology         $128.07   Hace 4d         -22.2%      4.3x       27.6
+RDDT   Reddit Inc. Class A Comm Technology         $100.85   Hace 4d         -13.3%      4.2x       30.9
+LSCC   Lattice Semiconductor Co Technology         $104.53   Hace 2d         -28.2%      3.4x       35.2
+CAT    Caterpillar Inc. Common  Industrials        $598.08   Hace 4d         -21.5%      3.0x       26.6
+LITE   Lumentum Holdings Inc. C Telecommunications $631.36   Hace 2d         -37.3%      2.9x       34.6
+LPLA   LPL Financial Holdings I Finance            $303.00   Hace 4d         -10.4%      2.8x       30.3
+FFIV   F5 Inc. Common Stock     Telecommunications $332.08   Hace 4d         -18.1%      2.8x       26.7
+MPWR   Monolithic Power Systems Technology         $1304.38  Hace 3d         -15.8%      2.8x       44.2
+COIN   Coinbase Global Inc. Cla Finance            $148.95   Hace 3d         -21.6%      2.7x       31.9
+TER    Teradyne Inc. Common Sto Industrials        $263.35   Hace 3d         -38.9%      2.7x       28.9
+MTZ    MasTec Inc. Common Stock Industrials        $178.30   Hace 3d         -13.8%      2.6x       40.6
+HPQ    HP Inc. Common Stock     Technology         $29.29    Hace 3d         -10.4%      2.6x       37.4
+STRL   Sterling Infrastructure  Industrials        $310.72   Hace 4d         -26.0%      2.5x       32.6
+DOCN   DigitalOcean Holdings In Technology         $87.37    Hace 2d         -34.6%      2.5x       33.8
+QCOM   QUALCOMM Incorporated Co Technology         $170.15   Hace 3d         -10.9%      2.4x       38.9
+PLXS   Plexus Corp. Common Stoc Technology         $207.75   Hace 4d         -20.0%      2.4x       35.8
+APP    Applovin Corporation Cla Technology         $259.18   Hace 3d         -14.8%      2.4x       25.0
+RIVN   Rivian Automotive Inc. C Industrials        $14.21    Hace 3d         -15.0%      2.4x       37.4
+AXSM   Axsome Therapeutics Inc. Health Care        $136.93   Hace 3d         -19.4%      2.3x       24.3
+ILMN   Illumina Inc. Common Sto Health Care        $238.05   Hace 3d         -13.6%      2.3x       38.6
+MDGL   Madrigal Pharmaceuticals Health Care        $376.21   Hace 1d         -13.1%      2.2x       30.6
+BWA    BorgWarner Inc. Common S Consumer Discretio $50.62    Hace 4d         -11.7%      2.2x       27.9
+SNX    TD SYNNEX Corporation Co Technology         $229.51   Hace 3d         -14.8%      2.2x       34.9
+DDOG   Datadog Inc. Class A Com Technology         $197.84   Hace 3d         -15.1%      2.2x       38.7
+SNDK   Sandisk Corporation Comm Technology         $1091.87  Hace 3d         -33.1%      2.1x       32.7
+ZBRA   Zebra Technologies Corpo Industrials        $333.36   Hace 1d         -12.4%      2.1x       29.7
+XMTR   Xometry Inc. Class A Com Consumer Discretio $112.03   Hace 2d         -11.3%      2.1x       48.4
+SNEX   StoneX Group Inc. Common Finance            $56.51    Hace 4d         -16.0%      2.1x       27.4
+MRVL   Marvell Technology Inc.  Technology         $162.51   Hace 4d         -18.5%      2.1x       39.8
+KLAC   KLA Corporation Common S Technology         $155.55   Hace 3d         -23.7%      2.0x       40.0
+SANM   Sanmina Corporation Comm Technology         $155.23   Hace 3d         -27.7%      2.0x       37.3
+AMD    Advanced Micro Devices I Technology         $503.36   Hace 3d         -20.4%      2.0x       39.7
+
+============================================================================================================
+ [i] REGLAS DE ORO INSTITUCIONALES (DERIVADAS DEL BACKTEST DE 20 AÑOS):
+============================================================================================================
+ 1. NUNCA comprar el día del pánico (Fase 1). 3 de cada 4 veces sigue cayendo y te saca el stop.
+ 2. El dinero real se gana esperando el Re-Test (Fase 2) cuando el volumen cae al 20%-45% del clímax.
+ 3. Si una acción pierde el suelo del clímax por más del -2% y no lo recupera, ABANDONAR EL TRADE.
+ 4. Si el mercado general (SPY) está en pánico conjunto, las probabilidades de rebote aumentan drásticamente.
+============================================================================================================
+ Fin del reporte. Archivo guardado en: C:\cTraderLogs\PROYECTO_CLIMAX_RUSSELL1000\04_SCANNER\REPORTES\REPORTE_RUSSELL1000_2026-11-04.txt
+============================================================================================================

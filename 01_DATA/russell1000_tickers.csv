@@ -1,0 +1,1001 @@
+symbol,name,marketCap,sector,industry
+AAPL,Apple Inc. Common Stock,4937502977600.0,Technology,Computer Manufacturing
+NVDA,NVIDIA Corporation Common Stock,4869646000000.0,Technology,Semiconductors
+MSFT,Microsoft Corporation Common Stock,3765971781210.0,Technology,Computer Software: Prepackaged Software
+GOOGL,Alphabet Inc. Class A Common Stock,3429903060000.0,Technology,Computer Software: Programming Data Processing
+GOOG,Alphabet Inc. Class C Capital Stock,3418223760000.0,Technology,Computer Software: Programming Data Processing
+AMZN,Amazon.com Inc. Common Stock,2656031162103.0,Consumer Discretionary,Catalog/Specialty Distribution
+TSM,Taiwan Semiconductor Manufacturing Company Ltd.,2067496449882.0,Technology,Semiconductors
+SPCX,Space Exploration Technologies Corp. Class A Common Stock,1852049657996.0,Technology,Computer Software: Programming Data Processing
+TSLA,Tesla Inc. Common Stock,1596202713754.0,Industrials,Auto Manufacturing
+META,Meta Platforms Inc. Class A Common Stock,1550948255433.0,Technology,Computer Software: Programming Data Processing
+AVGO,Broadcom Inc. Common Stock,1538206751399.0,Technology,Semiconductors
+LLY,Eli Lilly and Company Common Stock,1327381831291.0,Health Care,Biotechnology: Pharmaceutical Preparations
+SKHY,SK hynix Inc. American Depositary Shares,1076607230050.0,Technology,Semiconductors
+WMT,Walmart Inc. Common Stock,1013060057513.0,Consumer Discretionary,Department/Specialty Retail Stores
+MU,Micron Technology Inc. Common Stock,943143075291.0,Technology,Semiconductors
+JPM,JP Morgan Chase & Co. Common Stock,905325054293.0,Finance,Major Banks
+AMD,Advanced Micro Devices Inc. Common Stock,762104648607.0,Technology,Semiconductors
+V,Visa Inc.,760282215790.0,Consumer Discretionary,Business Services
+XOM,ExxonMobil Holdings Corporation Common Stock,738787221853.0,Energy,Integrated oil Companies
+JNJ,Johnson & Johnson Common Stock,651321865569.0,Health Care,Biotechnology: Pharmaceutical Preparations
+ASML,ASML Holding N.V. New York Registry Shares,588201315263.0,Technology,Industrial Machinery/Components
+MA,Mastercard Incorporated Common Stock,573321000623.0,Consumer Discretionary,Business Services
+ABBV,AbbVie Inc. Common Stock,510414156599.0,Health Care,Biotechnology: Pharmaceutical Preparations
+GOOGN,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock,507127500000.0,Technology,Computer Software: Programming Data Processing
+GOOGM,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,505898100000.0,Technology,Computer Software: Programming Data Processing
+COST,Costco Wholesale Corporation Common Stock,461098244102.0,Consumer Discretionary,Department/Specialty Retail Stores
+CVX,Chevron Corporation Common Stock,450021423079.0,Energy,Integrated oil Companies
+PLTR,Palantir Technologies Inc. Class A Common Stock,428382217623.0,Technology,Computer Software: Prepackaged Software
+KO,Coca-Cola Company (The) Common Stock,412251300763.0,Consumer Staples,Beverages (Production/Distribution)
+CSCO,Cisco Systems Inc. Common Stock (DE),400606252166.0,Telecommunications,Computer Communications Equipment
+PG,Procter & Gamble Company (The) Common Stock,379096610869.0,Consumer Discretionary,Package Goods/Cosmetics
+MRK,Merck & Company Inc. Common Stock (new),366029584214.0,Health Care,Biotechnology: Pharmaceutical Preparations
+ORCL,Oracle Corporation Common Stock,360489805920.0,Technology,Computer Software: Prepackaged Software
+UNH,UnitedHealth Group Incorporated Common Stock (DE),359432880533.0,Health Care,Medical Specialities
+BAC,Bank of America Corporation Common Stock,342043360427.0,Finance,Major Banks
+HD,Home Depot Inc. (The) Common Stock,340361815910.0,Consumer Discretionary,RETAIL: Building Materials
+GE,GE Aerospace Common Stock,326311869613.0,Technology,Consumer Electronics/Appliances
+PM,Philip Morris International Inc Common Stock,324652380964.0,Health Care, Medicinal Chemicals and Botanical Products 
+INTC,Intel Corporation Common Stock,318740550000.0,Technology,Semiconductors
+NVS,Novartis AG Common Stock,308204659192.0,Health Care,Biotechnology: Pharmaceutical Preparations
+AMAT,Applied Materials Inc. Common Stock,297226050327.0,Technology,Semiconductors
+HSBC,HSBC Holdings plc. Common Stock,294958098250.0,Finance,Savings Institutions
+MS,Morgan Stanley Common Stock,291701277413.0,Finance,Investment Bankers/Brokers/Service
+SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares) ,290271683725.0,Energy,Oil & Gas Production
+AZN,AstraZeneca PLC Ordinary Shares,289334432638.0,Health Care,Biotechnology: Pharmaceutical Preparations
+PANW,Palo Alto Networks Inc. Common Stock,287862811353.0,Technology,Computer peripheral equipment
+SAP,SAP  SE ADS,287003158680.0,Technology,Computer Software: Prepackaged Software
+LRCX,Lam Research Corporation Common Stock,284261352760.0,Technology,Industrial Machinery/Components
+RY,Royal Bank Of Canada Common Stock,283212803981.0,Finance,Commercial Banks
+CAT,Caterpillar Inc. Common Stock,282065705388.0,Industrials,Construction/Ag Equipment/Trucks
+TXN,Texas Instruments Incorporated Common Stock,275976910838.0,Technology,Semiconductors
+RTX,RTX Corporation Common Stock,273653048729.0,Industrials,Aerospace
+GS,Goldman Sachs Group Inc. (The) Common Stock,261681567798.0,Finance,Investment Bankers/Brokers/Service
+WFC,Wells Fargo & Company Common Stock,257828923727.0,Finance,Major Banks
+NFLX,Netflix Inc. Common Stock,255988356793.0,Consumer Discretionary,Consumer Electronics/Video Chains
+TM,Toyota Motor Corporation Common Stock,255243489769.0,Industrials,Auto Manufacturing
+MUFG,Mitsubishi UFJ Financial Group Inc. Common Stock,254562399234.0,Finance,Commercial Banks
+TMO,Thermo Fisher Scientific Inc Common Stock,252932657290.0,Industrials,Industrial Machinery/Components
+AMGN,Amgen Inc. Common Stock,251637166727.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+DELL,Dell Technologies Inc. Class C Common Stock ,249734531945.0,Technology,Computer Manufacturing
+CRWD,CrowdStrike Holdings Inc. Class A Common Stock,247597684144.0,Technology,Computer Software: Prepackaged Software
+BABA,Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share,245882330827.0,Consumer Discretionary,Business Services
+IBM,International Business Machines Corporation Common Stock,238652454471.0,Technology,Computer Manufacturing
+LIN,Linde plc Ordinary Shares,238595021622.0,Basic Materials,Major Chemicals
+GEV,GE Vernova Inc. Common Stock,228217800159.0,Technology,Consumer Electronics/Appliances
+CCZ,Comcast Holdings ZONES,225169311702.0,Telecommunications,Cable & Other Pay Television Services
+AXP,American Express Company Common Stock,219927650864.0,Finance,Finance: Consumer Services
+GILD,Gilead Sciences Inc. Common Stock,211266876123.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+ARM,Arm Holdings plc American Depositary Shares,209395433041.0,Technology,Semiconductors
+ANET,Arista Networks Inc. Common Stock,207017413723.0,Telecommunications,Computer Communications Equipment
+C,Citigroup Inc. Common Stock,206492467987.0,Finance,Major Banks
+TD,Toronto Dominion Bank (The) Common Stock,204206665979.0,Finance,Commercial Banks
+BHP,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares),203545242784.0,Energy,Coal Mining
+TTE,TotalEnergies SE Ordinary Shares,202433138175.0,Energy,Oil & Gas Production
+SHOP,Shopify Inc. Class A Subordinate Voting Shares,202431598326.0,Technology,Computer Software: Prepackaged Software
+ADI,Analog Devices Inc. Common Stock,200052852225.0,Technology,Semiconductors
+KLAC,KLA Corporation Common Stock,199496578423.0,Technology,Electronic Components
+APH,Amphenol Corporation Common Stock,197145813250.0,Technology,Electrical Products
+KOF,Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares),196721933061.0,Consumer Staples,Beverages (Production/Distribution)
+DIS,Walt Disney Company (The) Common Stock,195305555485.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
+PEP,PepsiCo Inc. Common Stock,191356104139.0,Consumer Staples,Beverages (Production/Distribution)
+ABT,Abbott Laboratories Common Stock,190619023887.0,Health Care,Biotechnology: Pharmaceutical Preparations
+MCD,McDonald's Corporation Common Stock,187977896295.0,Consumer Discretionary,Restaurants
+VZ,Verizon Communications Inc. Common Stock,186714155037.0,Telecommunications,Telecommunications Equipment
+CRM,Salesforce Inc. Common Stock,186146140000.0,Technology,Computer Software: Prepackaged Software
+UNP,Union Pacific Corporation Common Stock,182434877712.0,Industrials,Railroads
+BLK,BlackRock Inc. Common Stock,180755655642.0,Finance,Investment Bankers/Brokers/Service
+DE,Deere & Company Common Stock,180001925051.0,Industrials,Industrial Machinery/Components
+NVO,Novo Nordisk A/S Common Stock,179109789534.0,Health Care,Biotechnology: Pharmaceutical Preparations
+NEE,NextEra Energy Inc. Common Stock,178333933346.0,Utilities,Electric Utilities: Central
+COP,ConocoPhillips Common Stock,176404395416.0,Energy,Integrated oil Companies
+WELL,Welltower Inc. Common Stock,175332757257.0,Real Estate,Real Estate Investment Trusts
+PFE,Pfizer Inc. Common Stock,174808988975.0,Health Care,Biotechnology: Pharmaceutical Preparations
+ACN,Accenture plc Class A Ordinary Shares (Ireland),174496531085.0,Consumer Discretionary,Business Services
+QCOM,QUALCOMM Incorporated Common Stock,170221913916.0,Technology,Radio And Television Broadcasting And Communications Equipment
+TMUS,T-Mobile US Inc. Common Stock,169642502246.0,Telecommunications,Telecommunications Equipment
+SAN,Banco Santander S.A. Sponsored ADR (Spain),165880158665.0,Finance,Commercial Banks
+BUD,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),165600012544.0,Consumer Staples,Beverages (Production/Distribution)
+DHR,Danaher Corporation Common Stock,160383919896.0,Industrials,Industrial Machinery/Components
+TJX,TJX Companies Inc. (The) Common Stock,155096342601.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores
+SCHW,Charles Schwab Corporation (The) Common Stock,153409371189.0,Finance,Investment Bankers/Brokers/Service
+SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),153229558786.0,Finance,Commercial Banks
+SNDK,Sandisk Corporation Common Stock,152972450524.0,Technology,Electronic Components
+SCCO,Southern Copper Corporation Common Stock,151441408190.0,Basic Materials,Metal Mining
+ISRG,Intuitive Surgical Inc. Common Stock,151438241083.0,Health Care,Industrial Specialties
+UBS,UBS Group AG Registered Ordinary Shares,150454541356.0,Finance,Major Banks
+SONY,Sony Group Corporation American Depositary Shares ,150408300653.0,Consumer Staples,Consumer Electronics/Appliances
+MRVL,Marvell Technology Inc. Common Stock,150309429000.0,Technology,Semiconductors
+LMT,Lockheed Martin Corporation Common Stock,148570634216.0,Industrials,Military/Government/Technical
+T,AT&T Inc.,144429990404.0,Telecommunications,Telecommunications Equipment
+UL,Unilever PLC American Depositary Shares (each representing One Ordinary Share),143133508735.0,Consumer Discretionary,Package Goods/Cosmetics
+ETN,Eaton Corporation PLC Ordinary Shares,142181588000.0,Technology,Industrial Machinery/Components
+MNST,Monster Beverage Corporation,141110639692.0,Consumer Staples,Beverages (Production/Distribution)
+CB,Chubb Limited  Common Stock,140979591334.0,Finance,Property-Casualty Insurers
+VRTX,Vertex Pharmaceuticals Incorporated Common Stock,140201910111.0,Health Care,Biotechnology: Pharmaceutical Preparations
+BA,Boeing Company (The) Common Stock,138995719476.0,Industrials,Aerospace
+SPGI,S&P Global Inc. Common Stock,137751783000.0,Finance,Finance: Consumer Services
+PBR,Petroleo Brasileiro S.A. Petrobras ADS,136362792622.0,Energy,Oil & Gas Production
+STX,Seagate Technology Holdings PLC Ordinary Shares (Ireland),136304204080.0,Technology,Electronic Components
+UBER,Uber Technologies Inc. Common Stock,136259185672.0,Consumer Discretionary,Business Services
+PGR,Progressive Corporation (The) Common Stock,135994484438.0,Finance,Property-Casualty Insurers
+BBVA,Banco Bilbao Vizcaya Argentaria S.A. Common Stock,135710206808.0,Finance,Commercial Banks
+BTI,British American Tobacco  Industries p.l.c. Common Stock ADR,133746250390.0,Health Care, Medicinal Chemicals and Botanical Products 
+COF,Capital One Financial Corporation Common Stock,129304198884.0,Finance,Major Banks
+BMY,Bristol-Myers Squibb Company Common Stock,128818289070.0,Health Care,Biotechnology: Pharmaceutical Preparations
+MO,Altria Group Inc.,128367426731.0,Health Care, Medicinal Chemicals and Botanical Products 
+TBB,AT&T Inc. 5.350% Global Notes due 2066,127991900092.0,Telecommunications,Telecommunications Equipment
+MDT,Medtronic plc. Ordinary Shares,127005601098.0,Health Care,Biotechnology: Electromedical & Electrotherapeutic Apparatus
+WDC,Western Digital Corporation Common Stock,126742115651.0,Technology,Electronic Components
+METAM,Meta Platforms Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,125715944823.0,Technology,Computer Software: Programming Data Processing
+BP,BP p.l.c. Common Stock,125346507600.0,Energy,Integrated oil Companies
+SPOT,Spotify Technology S.A. Ordinary Shares,125188742843.0,Consumer Discretionary,Broadcasting
+PLD,Prologis Inc. Common Stock,123234010450.0,Real Estate,Real Estate Investment Trusts
+LOW,Lowe's Companies Inc. Common Stock,122393934245.0,Consumer Discretionary,RETAIL: Building Materials
+MPC,Marathon Petroleum Corporation Common Stock,120864169748.0,Energy,Integrated oil Companies
+BMO,Bank Of Montreal Common Stock,120306564380.0,Finance,Commercial Banks
+MFG,Mizuho Financial Group Inc. Sponosred ADR (Japan),119637224942.0,Finance,Major Banks
+SBUX,Starbucks Corporation Common Stock,119016000000.0,Consumer Discretionary,Restaurants
+ADP,Automatic Data Processing Inc. Common Stock,117946223093.0,Technology,EDP Services
+PH,Parker-Hannifin Corporation Common Stock,117068893720.0,Industrials,Metal Fabrications
+SYK,Stryker Corporation Common Stock,116799806937.0,Health Care,Medical/Dental Instruments
+HDB,HDFC Bank Limited Common Stock,116476487015.0,Finance,Commercial Banks
+MCK,McKesson Corporation Common Stock,116401486612.0,Health Care,Other Pharmaceuticals
+PDD,PDD Holdings Inc. American Depositary Shares,116263023016.0,Consumer Discretionary,Business Services
+BKNG,Booking Holdings Inc. Common Stock,115524751875.0,Consumer Discretionary,Transportation Services
+BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,115403886955.0,Finance,Major Banks
+EQNR,Equinor ASA,113512304762.0,Energy,Integrated oil Companies
+NEM,Newmont Corporation,113365584552.0,Basic Materials,Precious Metals
+CVS,CVS Health Corporation Common Stock,113201667360.0,Consumer Staples,Retail-Drug Stores and Proprietary Stores
+SNY,Sanofi ADS,111089808446.0,Health Care,Biotechnology: Pharmaceutical Preparations
+CNQ,Canadian Natural Resources Limited Common Stock,110972577600.0,Energy,Oil & Gas Production
+NOW,ServiceNow Inc. Common Stock,110038380000.0,Technology,Computer Software: Prepackaged Software
+CME,CME Group Inc. Class A Common Stock,109612903055.0,Finance,Investment Bankers/Brokers/Service
+SO,Southern Company (The) Common Stock,108835840213.0,Utilities,Electric Utilities: Central
+MAR,Marriott International Class A Common Stock,108557005694.0,Consumer Discretionary,Hotels/Resorts
+IBN,ICICI Bank Limited Common Stock,107616491927.0,Finance,Commercial Banks
+ENB,Enbridge Inc Common Stock,107458145039.0,Energy,Natural Gas Distribution
+PSX,Phillips 66 Common Stock,107285502444.0,Energy,Integrated oil Companies
+VLO,Valero Energy Corporation Common Stock,106383243224.0,Energy,Integrated oil Companies
+CM,Canadian Imperial Bank of Commerce Common Stock,106221788585.0,Finance,Commercial Banks
+GLW,Corning Incorporated Common Stock,106124616259.0,Industrials,Telecommunications Equipment
+RIO,Rio Tinto Plc Common Stock,103912072054.0,Basic Materials,Metal Mining
+SNOW,Snowflake Inc. Common Stock,102551904000.0,Technology,Computer Software: Prepackaged Software
+ABNB,Airbnb Inc. Class A Common Stock,102458218047.0,Consumer Discretionary,Diversified Commercial Services
+BN,Brookfield Corporation Class A Limited Voting Shares,101608081111.0,Real Estate,Building operators
+GD,General Dynamics Corporation Common Stock,100917746363.0,Industrials,Marine Transportation
+DUK,Duke Energy Corporation (Holding Company) Common Stock,100098167537.0,Utilities,Power Generation
+BNY,The Bank of New York Mellon Corporation Common Stock,99440938852.0,Finance,Major Banks
+REGN,Regeneron Pharmaceuticals Inc. Common Stock,99440288942.0,Health Care,Biotechnology: Pharmaceutical Preparations
+GSK,GSK plc American Depositary Shares (Each representing two Ordinary Shares),99375527258.0,Health Care,Biotechnology: Pharmaceutical Preparations
+EQIX,Equinix Inc. Common Stock REIT,98363701713.0,Real Estate,Real Estate Investment Trusts
+ADBE,Adobe Inc. Common Stock,97872124000.0,Technology,Computer Software: Prepackaged Software
+HCA,HCA Healthcare Inc. Common Stock,97705289025.0,Health Care,Hospital/Nursing Management
+MRSH,Marsh Common Stock,97661132479.0,Finance,Specialty Insurers
+ICE,Intercontinental Exchange Inc. Common Stock,96280127219.0,Finance,Investment Bankers/Brokers/Service
+CSX,CSX Corporation Common Stock,95156215600.0,Industrials,Railroads
+WM,Waste Management Inc. Common Stock,94521795882.0,Utilities,Environmental Services
+NET,Cloudflare Inc. Class A Common Stock,94421658027.0,Technology,Computer Software: Prepackaged Software
+RACE,Ferrari N.V. Common Shares,94300702210.0,Industrials,Auto Manufacturing
+USB,U.S. Bancorp Common Stock,94246531969.0,Finance,Major Banks
+INTU,Intuit Inc. Common Stock,94093795600.0,Technology,Computer Software: Prepackaged Software
+PWR,Quanta Services Inc. Common Stock,93597628931.0,Industrials,Engineering & Construction
+UPS,United Parcel Service Inc. Common Stock,93339247361.0,Industrials,Trucking Freight/Courier Services
+FTNT,Fortinet Inc. Common Stock,92727716412.0,Technology,Computer peripheral equipment
+EMR,Emerson Electric Company Common Stock,92572488000.0,Technology,Consumer Electronics/Appliances
+E,ENI S.p.A. Common Stock,92451959049.0,Energy,Oil & Gas Production
+PNC,PNC Financial Services Group Inc. (The) Common Stock,92419289897.0,Finance,Major Banks
+MMM,3M Company Common Stock,92163886819.0,Health Care,Medical/Dental Instruments
+CEG,Constellation Energy Corporation Common Stock ,91145573248.0,Utilities,Electric Utilities: Central
+ING,ING Group N.V. Common Stock,91078494649.0,Finance,Commercial Banks
+TT,Trane Technologies plc,90476009642.0,Industrials,Auto Parts:O.E.M.
+FCX,Freeport-McMoRan Inc. Common Stock,90426023423.0,Basic Materials,Metal Mining
+CDNS,Cadence Design Systems Inc. Common Stock,90410624290.0,Technology,Computer Software: Prepackaged Software
+BX,Blackstone Inc. Common Stock,90180101196.0,Finance,Investment Managers
+ELV,Elevance Health Inc. Common Stock,89360716518.0,Health Care,Medical Specialities
+SNPS,Synopsys Inc. Common Stock,89318007968.0,Technology,Computer Software: Prepackaged Software
+CTAS,Cintas Corporation Common Stock,89250568654.0,Industrials,Garments and Clothing
+JCI,Johnson Controls International plc Ordinary Share,88735067940.0,Industrials,Industrial Machinery/Components
+NGG,National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares,88638156566.0,Utilities,Natural Gas Distribution
+SU,Suncor Energy  Inc. Common Stock,88213465337.0,Energy,Integrated oil Companies
+MRNA,Moderna Inc. Common Stock,88163261368.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+KKR,KKR & Co. Inc. Common Stock,87977265254.0,Finance,Investment Managers
+AMT,American Tower Corporation (REIT) Common Stock,87326677407.0,Real Estate,Real Estate Investment Trusts
+MCO,Moody's Corporation Common Stock,87237848000.0,Finance,Finance: Consumer Services
+ASX,ASE Technology Holding Co. Ltd. American Depositary Shares (each representing Two Common Shares) ,87227625643.0,Technology,Semiconductors
+WMB,Williams Companies Inc. (The) Common Stock,87077292332.0,Utilities,Natural Gas Distribution
+ECL,Ecolab Inc. Common Stock,86490655538.0,Consumer Discretionary,Package Goods/Cosmetics
+VRT,Vertiv Holdings LLC Class A Common Stock,86345948805.0,Technology,Industrial Machinery/Components
+AEM,Agnico Eagle Mines Limited Common Stock,86150175827.0,Basic Materials,Precious Metals
+RCL,Royal Caribbean Cruises Ltd. Common Stock,85876889890.0,Consumer Discretionary,Marine Transportation
+SHW,Sherwin-Williams Company (The) Common Stock,85128388931.0,Consumer Discretionary,RETAIL: Building Materials
+MELI,MercadoLibre Inc. Common Stock,85007890626.0,Consumer Discretionary,Business Services
+CMCSA,Comcast Corporation Class A Common Stock,84762521216.0,Telecommunications,Cable & Other Pay Television Services
+HWM,Howmet Aerospace Inc. Common Stock,84697707765.0,Industrials,Metal Fabrications
+MDLZ,Mondelez International Inc. Class A Common Stock,84026351598.0,Consumer Staples,Packaged Foods
+DASH,DoorDash Inc. Class A Common Stock,82866021233.0,Consumer Discretionary,Business Services
+EOG,EOG Resources Inc. Common Stock,82817911599.0,Energy,Oil & Gas Production
+ITW,Illinois Tool Works Inc. Common Stock,82432210000.0,Industrials,Industrial Machinery/Components
+BAM,Brookfield Asset Management Inc Class A Limited Voting Shares,82209789316.0,Real Estate,Building operators
+TRV,The Travelers Companies Inc. Common Stock,81732603184.0,Finance,Property-Casualty Insurers
+HLT,Hilton Worldwide Holdings Inc. Common Stock ,81149563312.0,Consumer Discretionary,Hotels/Resorts
+EPD,Enterprise Products Partners L.P. Common Stock,80699661806.0,Utilities,Natural Gas Distribution
+MSI,Motorola Solutions Inc. Common Stock,80646777830.0,Technology,Radio And Television Broadcasting And Communications Equipment
+CP,Canadian Pacific Kansas City Limited Common Shares,79555563163.0,Industrials,Railroads
+CVNA,Carvana Co. Class A Common Stock,79434799200.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
+ITUB,Itau Unibanco Banco Holding SA American Depositary Shares (Each repstg 500 Preferred shares),79062652107.0,Finance,Major Banks
+NOC,Northrop Grumman Corporation Common Stock,78891252031.0,Industrials,Industrial Machinery/Components
+CI,The Cigna Group Common Stock,78001149062.0,Health Care,Medical Specialities
+NSC,Norfolk Southern Corporation Common Stock,77645496016.0,Industrials,Railroads
+DDOG,Datadog Inc. Class A Common Stock,77596112686.0,Technology,Computer Software: Prepackaged Software
+CL,Colgate-Palmolive Company Common Stock,77449105582.0,Consumer Discretionary,Package Goods/Cosmetics
+SLB,SLB Limited Common Shares,77211109056.0,Energy,Oilfield Services/Equipment
+APP,Applovin Corporation Class A Common Stock,76584881350.0,Technology,Computer Software: Programming Data Processing
+CNI,Canadian National Railway Company Common Stock,76035963000.0,Industrials,Railroads
+BCS,Barclays PLC Common Stock,75975669541.0,Finance,Commercial Banks
+GM,General Motors Company Common Stock,75868835105.0,Industrials,Auto Manufacturing
+HOOD,Robinhood Markets Inc. Class A Common Stock,75497188664.0,Finance,Investment Bankers/Brokers/Service
+RSG,Republic Services Inc. Common Stock,74932215448.0,Utilities,Environmental Services
+MFC,Manulife Financial Corporation Common Stock,74699539407.0,Finance,Life Insurance
+LYG,Lloyds Banking Group Plc American Depositary Shares,74697910127.0,Finance,Commercial Banks
+FDX,FedEx Corporation Common Stock,74533944092.0,Consumer Discretionary,Air Freight/Delivery Services
+AMX,America Movil S.A.B. de C.V. American Depositary Shares (each representing the right to receive twenty (20) Series B Shares,74461215000.0,Telecommunications,Telecommunications Equipment
+NTES,NetEase Inc. American Depositary Shares,73697414846.0,Technology,Computer Software: Prepackaged Software
+ROST,Ross Stores Inc. Common Stock,73662692635.0,Consumer Discretionary,Clothing/Shoe/Accessory Stores
+ORLY,O'Reilly Automotive Inc. Common Stock,73372743834.0,Consumer Discretionary,Auto & Home Supply Stores
+KMI,Kinder Morgan Inc. Common Stock,72868565141.0,Utilities,Natural Gas Distribution
+URI,United Rentals Inc. Common Stock,72777995867.0,Consumer Discretionary,Diversified Commercial Services
+TGT,Target Corporation Common Stock,71951517048.0,Consumer Discretionary,Department/Specialty Retail Stores
+SPG,Simon Property Group Inc. Common Stock,71741077421.0,Real Estate,Real Estate Investment Trusts
+AJG,Arthur J. Gallagher & Co. Common Stock,71479507000.0,Finance,Specialty Insurers
+HON,Honeywell International Inc. Common Stock,71015315573.0,Industrials,Aerospace
+AEP,American Electric Power Company Inc. Common Stock,70968116589.0,Utilities,Electric Utilities: Central
+AON,Aon plc Class A Ordinary Shares (Ireland),70728959335.0,Finance,Specialty Insurers
+RELX,RELX PLC PLC American Depositary Shares (Each representing One Ordinary Share),70706296293.0,Consumer Discretionary,Business Services
+APO,Apollo Global Management Inc. (New) Common Stock,70546285774.0,Finance,Investment Managers
+APD,Air Products and Chemicals Inc. Common Stock,70375308046.0,Basic Materials,Major Chemicals
+CMI,Cummins Inc. Common Stock,68914842192.0,Industrials,Industrial Machinery/Components
+HPE,Hewlett Packard Enterprise Company Common Stock,67952922037.0,Technology,Retail: Computer Software & Peripheral Equipment
+TDG,Transdigm Group Incorporated Common Stock,67084696271.0,Industrials,Military/Government/Technical
+ALL,Allstate Corporation (The) Common Stock,66751970221.0,Finance,Property-Casualty Insurers
+DLR,Digital Realty Trust Inc. Common Stock,66566426973.0,Real Estate,Real Estate Investment Trusts
+TAK,Takeda Pharmaceutical Company Limited American Depositary Shares (each representing 1/2 of a share of Common Stock),65945956969.0,Health Care,Biotechnology: Pharmaceutical Preparations
+GWW,W.W. Grainger Inc. Common Stock,64889083756.0,Industrials,Office Equipment/Supplies/Services
+NXPI,NXP Semiconductors N.V. Common Stock,64838110633.0,Technology,Semiconductors
+IMO,Imperial Oil Limited Common Stock,64583845150.0,Energy,Integrated oil Companies
+COR,Cencora Inc. Common Stock,64469049424.0,Health Care,Other Pharmaceuticals
+CRH,CRH PLC Ordinary Shares,64254638239.0,Industrials,Building Materials
+BSX,Boston Scientific Corporation Common Stock,64229852592.0,Health Care,Medical/Dental Instruments
+DB,Deutsche Bank AG Common Stock,64225560000.0,Finance,Major Banks
+MET,MetLife Inc. Common Stock,64145041011.0,Finance,Life Insurance
+LNG,Cheniere Energy Inc. Common Stock,63644233876.0,Utilities,Oil/Gas Transmission
+TRP,TC Energy Corporation Common Stock,63630000000.0,Utilities,Natural Gas Distribution
+TRGP,Targa Resources Inc. Common Stock,63199254819.0,Utilities,Natural Gas Distribution
+NUE,Nucor Corporation Common Stock,62992031441.0,Industrials,Steel/Iron Ore
+TEL,TE Connectivity plc Ordinary Shares,62972022222.0,Technology,Electronic Components
+BRKRP,Bruker Corporation 6.375% Mandatory Convertible Preferred Stock Series A,62700429313.0,Industrials,Biotechnology: Laboratory Analytical Instruments
+NWG,NatWest Group plc American Depositary Shares (each representing two (2) Ordinary Shares),62646545186.0,Finance,Commercial Banks
+B,Barrick Mining Corporation Common Shares,62494231389.0,Basic Materials,Precious Metals
+AFL,AFLAC Incorporated Common Stock,62462361498.0,Finance,Accident &Health Insurance
+PSA,Public Storage Common Stock,62263710945.0,Real Estate,Real Estate Investment Trusts
+LITE,Lumentum Holdings Inc. Common Stock,61994906646.0,Telecommunications,Telecommunications Equipment
+MPWR,Monolithic Power Systems Inc. Common Stock,61131434850.0,Technology,Semiconductors
+OXY,Occidental Petroleum Corporation Common Stock,60697981167.0,Energy,Oil & Gas Production
+FAST,Fastenal Company Common Stock,60290693194.0,Consumer Discretionary,RETAIL: Building Materials
+NDAQ,Nasdaq Inc. Common Stock,60280054014.0,Finance,Investment Bankers/Brokers/Service
+TFC,Truist Financial Corporation Common Stock,60128163630.0,Finance,Major Banks
+MPLX,MPLX LP Common Units Representing Limited Partner Interests,59756805314.0,Energy,Natural Gas Distribution
+D,Dominion Energy Inc. Common Stock,59564214802.0,Utilities,Electric Utilities: Central
+CAH,Cardinal Health Inc. Common Stock,58892488214.0,Health Care,Other Pharmaceuticals
+BMNP,BitMine Immersion Technologies Inc. 9.5% Series A Perpetual Preferred Stock,58669799080.0,Finance,Finance: Consumer Services
+OKE,ONEOK Inc. Common Stock,58329274431.0,Utilities,Oil & Gas Production
+NKE,Nike Inc. Common Stock,58105281390.0,Consumer Discretionary,Shoe Manufacturing
+BE,Bloom Energy Corporation Class A Common Stock,58022625216.0,Energy,Industrial Machinery/Components
+CVE,Cenovus Energy Inc Common Stock,57525000000.0,Energy,Oil & Gas Production
+SOMN,Southern Company (The) 2025 Series A Corporate Units,56574850668.0,Utilities,Electric Utilities: Central
+NU,Nu Holdings Ltd. Class A Ordinary Shares,56422927604.0,Finance,Finance: Consumer Services
+SRE,DBA Sempra Common Stock,56215812918.0,Utilities,Natural Gas Distribution
+FANG,Diamondback Energy Inc. Common Stock,55932064268.0,Energy,Oil & Gas Production
+AME,AMETEK Inc.,55460587536.0,Industrials,Industrial Machinery/Components
+MSTR,Strategy Inc Common Stock Class A,55177831250.0,Technology,Computer Software: Prepackaged Software
+DAL,Delta Air Lines Inc. Common Stock,54883050740.0,Consumer Discretionary,Air Freight/Delivery Services
+NTRA,Natera Inc. Common Stock,54619108896.0,Health Care,Medical Specialities
+O,Realty Income Corporation Common Stock,54483234340.0,Real Estate,Real Estate Investment Trusts
+DEO,Diageo plc Common Stock,54345734228.0,Consumer Staples,Beverages (Production/Distribution)
+ARGX,argenx SE American Depositary Shares,54303165113.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+WPM,Wheaton Precious Metals Corp Common Shares (Canada),54113160187.0,Basic Materials,Precious Metals
+BDX,Becton Dickinson and Company Common Stock,54096018480.0,Health Care,Medical/Dental Instruments
+PCAR,PACCAR Inc. Common Stock,54093157501.0,Industrials,Auto Manufacturing
+ADSK,Autodesk Inc. Common Stock,53903190000.0,Technology,Computer Software: Prepackaged Software
+EW,Edwards Lifesciences Corporation Common Stock,53755064000.0,Health Care,Industrial Specialties
+DVN,Devon Energy Corporation Common Stock,53493000000.0,Energy,Oil & Gas Production
+EBAY,eBay Inc. Common Stock,53088270000.0,Consumer Discretionary,Business Services
+TRI,Thomson Reuters Corporation Common Shares,52954368000.0,Consumer Discretionary,Publishing
+IDXX,IDEXX Laboratories Inc. Common Stock,52912548750.0,Health Care,Biotechnology: In Vitro & In Vivo Diagnostic Substances
+GRMN,Garmin Ltd. Common Stock (Switzerland),52854393288.0,Industrials,Industrial Machinery/Components
+BKR,Baker Hughes Company Class A Common Stock,52682812993.0,Consumer Discretionary,Oil and Gas Field Machinery
+CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,52471289606.0,Consumer Staples,Beverages (Production/Distribution)
+AZO,AutoZone Inc. Common Stock,52355052216.0,Consumer Discretionary,Auto & Home Supply Stores
+LHX,L3Harris Technologies Inc. Common Stock,51942556478.0,Industrials,Industrial Machinery/Components
+ETR,Entergy Corporation Common Stock,51268802685.0,Utilities,Electric Utilities: Central
+XEL,Xcel Energy Inc. Common Stock,50919899960.0,Utilities,Power Generation
+KEYS,Keysight Technologies Inc. Common Stock,50892964070.0,Industrials,Industrial Machinery/Components
+INFY,Infosys Limited American Depositary Shares,50826191940.0,Technology,EDP Services
+F,Ford Motor Company Common Stock,50314540072.0,Industrials,Auto Manufacturing
+KDP,Keurig Dr Pepper Inc. Common Stock,50105614719.0,Consumer Staples,Beverages (Production/Distribution)
+HONA,Honeywell Aerospace Inc. Common Stock ,50075178496.0,Industrials,Aerospace
+FITB,Fifth Third Bancorp Common Stock,49851884243.0,Finance,Major Banks
+VEEV,Veeva Systems Inc. Class A Common Stock,49706016950.0,Technology,Computer Software: Prepackaged Software
+HBANL,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/40th Interest in a Share of 6.875% Series J Non-Cumulative Perpetual Preferred Stock,49437449267.0,Finance,Major Banks
+HUM,Humana Inc. Common Stock,49282159206.0,Health Care,Medical Specialities
+VYLR,Vylor Inc. Common Stock,49133514736.0,Consumer Staples,Farming/Seeds/Milling
+VMRK,Vivmark Residential Common Shares of Beneficial Interest,48998250000.0,Real Estate,Real Estate Investment Trusts
+ROK,Rockwell Automation Inc. Common Stock,48978343152.0,Industrials,Industrial Machinery/Components
+PYPL,PayPal Holdings Inc. Common Stock,48826094756.0,Industrials,Diversified Commercial Services
+A,Agilent Technologies Inc. Common Stock,48488943599.0,Industrials,Biotechnology: Laboratory Analytical Instruments
+VALE,VALE S.A.  American Depositary Shares Each Representing one common share,48416292763.0,Basic Materials,Metal Mining
+WAB,Westinghouse Air Brake Technologies Corporation Common Stock,48124045707.0,Industrials,Railroads
+EXC,Exelon Corporation Common Stock,48070951065.0,Utilities,Power Generation
+WDAY,Workday Inc. Class A Common Stock,47749330000.0,Technology,EDP Services
+NOK,Nokia Corporation Sponsored American Depositary Shares,47660589477.0,Technology,Radio And Television Broadcasting And Communications Equipment
+TEVA,Teva Pharmaceutical Industries Limited Ordinary Shares,47427550619.0,Health Care,Biotechnology: Pharmaceutical Preparations
+ROP,Roper Technologies Inc. Common Stock,47426925118.0,Industrials,Industrial Machinery/Components
+HEI,Heico Corporation Common Stock,47180702354.0,Industrials,Aerospace
+TEAM,Atlassian Corporation Class A Common Stock,47173454296.0,Technology,Computer Software: Prepackaged Software
+WCN,Waste Connections Inc. Common Shares,47075528163.0,Utilities,Environmental Services
+FERG,Ferguson Enterprises Inc. Common Stock,46846509949.0,Miscellaneous,Miscellaneous
+MT,Arcelor Mittal NY Registry Shares NEW,46580900123.0,Industrials,Steel/Iron Ore
+XYZ,Block Inc. Class A Common Stock,46309278600.0,Technology,Computer Software: Prepackaged Software
+SE,Sea Limited American Depositary Shares each representing one Class A Ordinary Share,46230331721.0,Consumer Discretionary,Other Consumer Services
+STT,State Street Corporation Common Stock,46065533460.0,Finance,Major Banks
+VTR,Ventas Inc. Common Stock,45859270400.0,Real Estate,Real Estate Investment Trusts
+MSCI,MSCI Inc. Common Stock,45560515000.0,Consumer Discretionary,Business Services
+VST,Vistra Corp. Common Stock,45179853599.0,Utilities,Electric Utilities: Central
+CARR,Carrier Global Corporation Common Stock ,45137898565.0,Industrials,Industrial Machinery/Components
+SLF,Sun Life Financial Inc. Common Stock,44900009147.0,Finance,Life Insurance
+HMC,Honda Motor Company Ltd. Common Stock,44492194452.0,Industrials,Auto Manufacturing
+FNV,Franco-Nevada Corporation,44220178419.0,Basic Materials,Precious Metals
+MDLN,Medline Inc. Class A Common Stock,44213612956.0,Health Care,Medical/Dental Instruments
+WAT,Waters Corporation Common Stock,44165473338.0,Industrials,Biotechnology: Laboratory Analytical Instruments
+ARES,Ares Management Corporation Class A Common Stock,43913660368.0,Finance,Investment Managers
+ED,Consolidated Edison Inc. Common Stock,43817296438.0,Utilities,Power Generation
+AMP,Ameriprise Financial Inc. Common Stock,43780396241.0,Finance,Investment Managers
+BTSGU,BrightSpring Health Services Inc. Tangible Equity Unit,43496046337.0,Health Care,Medical/Nursing Services
+FMX,Fomento Economico Mexicano S.A.B. de C.V. Common Stock,43334682730.0,Consumer Staples,Beverages (Production/Distribution)
+AIG,American International Group Inc. New Common Stock,43086397126.0,Finance,Property-Casualty Insurers
+YUM,Yum! Brands Inc.,43009210996.0,Consumer Discretionary,Restaurants
+STRF,Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock,42978449930.0,Technology,Computer Software: Prepackaged Software
+WDS,Woodside Energy Group Limited American Depositary Shares each representing one Ordinary Share,42850797223.0,Energy,Oil & Gas Production
+DHI,D.R. Horton Inc. Common Stock,42774714762.0,Consumer Discretionary,Homebuilding
+IQV,IQVIA Holdings Inc. Common Stock,42590912000.0,Health Care,Biotechnology: Commercial Physical & Biological Resarch
+ABEV,Ambev S.A. American Depositary Shares (Each representing 1 Common Share),42398808254.0,Consumer Staples,Beverages (Production/Distribution)
+STM,STMicroelectronics N.V. Common Stock,42101357414.0,Technology,Semiconductors
+FIX,Comfort Systems USA Inc. Common Stock,41987982827.0,Industrials,Engineering & Construction
+STRC,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,41893966706.0,Technology,Computer Software: Prepackaged Software
+LYV,Live Nation Entertainment Inc. Common Stock,41742538299.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
+CMG,Chipotle Mexican Grill Inc. Common Stock,41630327250.0,Consumer Discretionary,Restaurants
+AU,AngloGold Ashanti PLC Ordinary Shares,41604578999.0,Basic Materials,Precious Metals
+MCHP,Microchip Technology Incorporated Common Stock,41328391472.0,Technology,Semiconductors
+UMC,United Microelectronics Corporation (NEW) Common Stock,41263976499.0,Technology,Semiconductors
+FER,Ferrovial N.V. Ordinary Shares,41117010527.0,Industrials,Military/Government/Technical
+PAYX,Paychex Inc. Common Stock,41112184827.0,Industrials,Diversified Commercial Services
+ONC,BeOne Medicines Ltd. American Depositary Shares,41077077104.0,Health Care,Biotechnology: Pharmaceutical Preparations
+PRU,Prudential Financial Inc. Common Stock,40813500000.0,Finance,Life Insurance
+TER,Teradyne Inc. Common Stock,40750121259.0,Industrials,Electrical Products
+SKYD,Skydance Corporation Class B Common Stock,40690377162.0,Industrials,Broadcasting
+CCL,Carnival Corporation Ltd. Common Shares,40405534376.0,Consumer Discretionary,Marine Transportation
+KR,Kroger Company (The) Common Stock,40372643532.0,Consumer Staples,Food Chains
+RVMD,Revolution Medicines Inc. Common Stock,40331683775.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+CIEN,Ciena Corporation Common Stock,40321835999.0,Utilities,Telecommunications Equipment
+SYY,Sysco Corporation Common Stock,40210146739.0,Consumer Discretionary,Food Distributors
+IX,ORIX Corporation American Depositary Shares,40053724710.0,Finance,Diversified Financial Services
+ALAB,Astera Labs Inc. Common Stock,39844323836.0,Technology,Semiconductors
+KB,KB Financial Group Inc,39693104312.0,Finance,Commercial Banks
+CBRE,CBRE Group Inc Common Stock Class A,39410837735.0,Finance,Real Estate
+COHR,Coherent Corp. Common Stock,39377085067.0,Technology,Electronic Components
+MLM,Martin Marietta Materials Inc. Common Stock,39218847185.0,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
+RKT,Rocket Companies Inc. Class A Common Stock,39077835700.0,Finance,Finance: Consumer Services
+CBOE,Cboe Global Markets Inc. Common Stock,39049343875.0,Finance,Investment Bankers/Brokers/Service
+VIK,Viking Holdings Ltd Ordinary Shares,38810132555.0,Consumer Discretionary,Marine Transportation
+HLN,Haleon plc American Depositary Shares (Each representing two Ordinary Shares),38528883674.0,Consumer Discretionary,Package Goods/Cosmetics
+WEC,WEC Energy Group Inc. Common Stock,38459203260.0,Utilities,Power Generation
+NBIS,Nebius Group N.V. Class A Ordinary Shares,38437609273.0,Technology,Computer Software: Programming Data Processing
+RPRX,Royalty Pharma plc Class A Ordinary Shares ,38249080090.0,Health Care,Biotechnology: Pharmaceutical Preparations
+HBANM,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,38211742279.0,Finance,Major Banks
+EL,Estee Lauder Companies Inc. (The) Common Stock,37960557137.0,Consumer Discretionary,Package Goods/Cosmetics
+CHT,Chunghwa Telecom Co. Ltd.,37941671027.0,Telecommunications,Telecommunications Equipment
+P,Everpure Inc. Class A common stock,37914596619.0,Technology,Electronic Components
+ERIC,Ericsson American Depositary Shares,37354577224.0,Technology,Radio And Television Broadcasting And Communications Equipment
+ACGL,Arch Capital Group Ltd. Common Stock,37299755763.0,Finance,Property-Casualty Insurers
+VMC,Vulcan Materials Company (Holding Company) Common Stock,37109506177.0,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
+PEG,Public Service Enterprise Group Incorporated Common Stock,37072481831.0,Utilities,Power Generation
+CCI,Crown Castle Inc. Common Stock,37027386856.0,Real Estate,Real Estate Investment Trusts
+BIIB,Biogen Inc. Common Stock,36808713729.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+ALC,Alcon Inc. Ordinary Shares,36792911000.0,Health Care,Ophthalmic Goods
+ODFL,Old Dominion Freight Line Inc. Common Stock,36542457495.0,Industrials,Trucking Freight/Courier Services
+ADM,Archer-Daniels-Midland Company Common Stock,36518077604.0,Consumer Staples,Packaged Foods
+COIN,Coinbase Global Inc. Class A Common Stock,36492341903.0,Finance,Finance: Consumer Services
+ZS,Zscaler Inc. Common Stock,36490010865.0,Technology,EDP Services
+NTAP,NetApp Inc. Common Stock,36388584866.0,Technology,Electronic Components
+HIG,The Hartford Insurance Group Inc. Common Stock,36239863561.0,Finance,Property-Casualty Insurers
+VOD,Vodafone Group Plc American Depositary Shares,36218734200.0,Telecommunications,Telecommunications Equipment
+KMB,Kimberly-Clark Corporation Common Stock,36001680864.0,Consumer Discretionary,Containers/Packaging
+GEHC,GE HealthCare Technologies Inc. Common Stock ,35967564456.0,Health Care,Medical Electronics
+HBANZ,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/1000th Interest in a Share of 5.50% Series L Non-Cumulative Perpetual Preferred Stock,35934354685.0,Finance,Major Banks
+TTWO,Take-Two Interactive Software Inc. Common Stock,35918943100.0,Technology,Computer Software: Prepackaged Software
+STLD,Steel Dynamics Inc.,35826007150.0,Industrials,Steel/Iron Ore
+PCG,Pacific Gas & Electric Co. Common Stock,35592701331.0,Utilities,Power Generation
+UAL,United Airlines Holdings Inc. Common Stock,35491461525.0,Consumer Discretionary,Air Freight/Delivery Services
+MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,35349865784.0,Technology,Semiconductors
+JD,JD.com Inc. American Depositary Shares,35347200000.0,Consumer Discretionary,Other Specialty Stores
+PPLC,PPL Corporation Corporate Units,35264251249.0,Utilities,Electric Utilities: Central
+TKO,TKO Group Holdings Inc. Class A Common Stock,35041394665.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
+SMCIP,Super Micro Computer Inc. Depositary Shares representing a 1/20th Interest in a Share of 7% Series A Mandatory Convertible Preferred Stock,34602366775.0,Technology,Computer Manufacturing
+AXON,Axon Enterprise Inc. Common Stock,34560833463.0,Industrials,Ordnance And Accessories
+ESLT,Elbit Systems Ltd. Ordinary Shares,34531487485.0,Industrials,Military/Government/Technical
+HSY,The Hershey Company Common Stock,34417891616.0,Consumer Staples,Specialty Foods
+ZTS,Zoetis Inc. Class A Common Stock,34371939214.0,Health Care,Biotechnology: Pharmaceutical Preparations
+SUNB,Sunbelt Rentals Holdings Inc. Common Stock,34330103071.0,Consumer Discretionary,Diversified Commercial Services
+EQT,EQT Corporation Common Stock,34305107160.0,Energy,Oil & Gas Production
+IRM,Iron Mountain Incorporated (Delaware)Common Stock REIT,34289409886.0,Real Estate,Real Estate Investment Trusts
+GMAB,Genmab A/S ADS,34273295566.0,Health Care,Biotechnology: Pharmaceutical Preparations
+ILMN,Illumina Inc. Common Stock,34258896000.0,Health Care,Medical Specialities
+EXPE,Expedia Group Inc. Common Stock,34233126450.0,Consumer Discretionary,Transportation Services
+IBKR,Interactive Brokers Group Inc. Class A Common Stock,33903839536.0,Finance,Investment Bankers/Brokers/Service
+NTR,Nutrien Ltd. Common Shares,33833748757.0,Industrials,Agricultural Chemicals
+BSBR,Banco Santander Brasil SA American Depositary Shares each representing one unit,33695103571.0,Finance,Commercial Banks
+QSR,Restaurant Brands International Inc. Common Shares,33683316026.0,Consumer Discretionary,Restaurants
+MTD,Mettler-Toledo International Inc. Common Stock,33625152948.0,Industrials,Biotechnology: Laboratory Analytical Instruments
+EC,Ecopetrol S.A. American Depositary Shares,33242847665.0,Energy,Oil & Gas Production
+CNC,Centene Corporation Common Stock,32936874040.0,Health Care,Medical Specialities
+RMD,ResMed Inc. Common Stock,32764658119.0,Health Care,Medical/Dental Instruments
+RKLB,Rocket Lab Corporation Common Stock,32687449610.0,Industrials,Military/Government/Technical
+UI,Ubiquiti Inc. Common Stock,32675784600.0,Technology,Radio And Television Broadcasting And Communications Equipment
+EXR,Extra Space Storage Inc Common Stock,32556119239.0,Real Estate,Real Estate Investment Trusts
+MTB,M&T Bank Corporation Common Stock,32411341681.0,Finance,Major Banks
+OKTA,Okta Inc. Class A Common Stock,32319144959.0,Technology,Computer Software: Prepackaged Software
+HBAN,Huntington Bancshares Incorporated Common Stock,32266349889.0,Finance,Major Banks
+VG,Venture Global Inc. Class A common stock,32176194992.0,Utilities,Oil/Gas Transmission
+AGNCN,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock,32163592461.0,Real Estate,Real Estate Investment Trusts
+TWLO,Twilio Inc. Class A Common Stock,32122785043.0,Technology,Computer Software: Prepackaged Software
+CCJ,Cameco Corporation Common Stock,31959409926.0,Basic Materials,Other Metals and Minerals
+IR,Ingersoll Rand Inc. Common Stock,31769956234.0,Industrials,Industrial Machinery/Components
+AGNCO,AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock,31711391458.0,Real Estate,Real Estate Investment Trusts
+DXCM,DexCom Inc. Common Stock,31611320149.0,Health Care,Medical/Dental Instruments
+BSP,Bending Spoons S.p.A. Ordinary Shares,31515470634.0,Technology,Computer Software: Programming Data Processing
+CLS,Celestica Inc. Common Stock,31429584790.0,Technology,Electrical Products
+PUK,Prudential Public Limited Company Common Stock,31307435491.0,Finance,Life Insurance
+CQP,Cheniere Energy Partners LP Common Units,31226562485.0,Utilities,Oil/Gas Transmission
+RJF,Raymond James Financial Inc. Common Stock,31220305695.0,Finance,Investment Bankers/Brokers/Service
+GFI,Gold Fields Limited American Depositary Shares,31119993068.0,Basic Materials,Precious Metals
+FLEX,Flex Ltd. Ordinary Shares,31108599697.0,Technology,Electrical Products
+AGNCP,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 6.125% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,30978953213.0,Real Estate,Real Estate Investment Trusts
+NTRS,Northern Trust Corporation Common Stock,30909564772.0,Finance,Major Banks
+AEE,Ameren Corporation Common Stock,30845875026.0,Utilities,Power Generation
+TECK,Teck Resources Ltd Ordinary Shares,30805340000.0,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
+RBLX,Roblox Corporation Class A Common Stock,30689788362.0,Technology,Computer Software: Prepackaged Software
+TS,Tenaris S.A. American Depositary Shares,30681646681.0,Industrials,Steel/Iron Ore
+WSM,Williams-Sonoma Inc. Common Stock (DE),30557806435.0,Consumer Discretionary,Home Furnishings
+TDY,Teledyne Technologies Incorporated Common Stock,30379891942.0,Industrials,Industrial Machinery/Components
+FTS,Fortis Inc. Common Shares,30291261000.0,Utilities,Electric Utilities: Central
+AGNCM,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Floating Cumulative Redeemable Preferred Stock,30278360110.0,Real Estate,Real Estate Investment Trusts
+AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,30240145941.0,Real Estate,Real Estate Investment Trusts
+SHG,Shinhan Financial Group Co Ltd American Depositary Shares,30190344870.0,Finance,Major Banks
+AGNCZ,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 8.75% Series H Fixed-Rate Cumulative Redeemable Preferred Stock,30189193715.0,Real Estate,Real Estate Investment Trusts
+SN,SharkNinja Inc. Ordinary Shares,30036632317.0,Consumer Discretionary,Consumer Electronics/Appliances
+WTW,Willis Towers Watson Public Limited Company Ordinary Shares,30017305678.0,Finance,Specialty Insurers
+DG,Dollar General Corporation Common Stock,29955347746.0,Consumer Discretionary,Department/Specialty Retail Stores
+EME,EMCOR Group Inc. Common Stock,29892601051.0,Industrials,Engineering & Construction
+OTIS,Otis Worldwide Corporation Common Stock ,29836282904.0,Technology,Consumer Electronics/Appliances
+CPRT,Copart Inc. (DE) Common Stock,29579250051.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
+KHC,The Kraft Heinz Company Common Stock,29562586287.0,Consumer Staples,Packaged Foods
+ATO,Atmos Energy Corporation Common Stock,29513850781.0,Utilities,Oil/Gas Transmission
+STRD,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock,29390761292.0,Technology,Computer Software: Prepackaged Software
+HBANP,Huntington Bancshares Incorporated Depositary Shares 4.500% Series H Non-Cumulative Perpetual Preferred Stock,29384346120.0,Finance,Major Banks
+AWK,American Water Works Company Inc. Common Stock,29354000171.0,Utilities,Water Supply
+PBA,Pembina Pipeline Corp. Ordinary Shares (Canada),29292925350.0,Energy,Oil & Gas Production
+CTSH,Cognizant Technology Solutions Corporation Class A Common Stock,29097210363.0,Technology,EDP Services
+RYAAY,Ryanair Holdings plc American Depositary Shares,29095466194.0,Consumer Discretionary,Air Freight/Delivery Services
+LH,Labcorp Holdings Inc. Common Stock,28873908000.0,Health Care,Medical Specialities
+TW,Tradeweb Markets Inc. Class A Common Stock,28789284228.0,Finance,Investment Bankers/Brokers/Service
+DOV,Dover Corporation Common Stock,28717689700.0,Industrials,Industrial Machinery/Components
+BBD,Banco Bradesco Sa American Depositary Shares,28663973839.0,Finance,Major Banks
+HAL,Halliburton Company Common Stock,28626842697.0,Energy,Oilfield Services/Equipment
+ECHO,EchoStar  Corporation Common Stock,28566840356.0,Consumer Discretionary,Telecommunications Equipment
+WST,West Pharmaceutical Services Inc. Common Stock,28413343364.0,Health Care,Medical/Dental Instruments
+STRK,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,28323157185.0,Technology,Computer Software: Prepackaged Software
+CNP,CenterPoint Energy Inc (Holding Co) Common Stock,28271815196.0,Utilities,Electric Utilities: Central
+DTE,DTE Energy Company Common Stock,28268764174.0,Utilities,Electric Utilities: Central
+CINF,Cincinnati Financial Corporation Common Stock,28212127345.0,Finance,Property-Casualty Insurers
+VLTO,Veralto Corp Common Stock ,28131509037.0,Industrials,Electrical Products
+WRB,W.R. Berkley Corporation Common Stock,27901461080.0,Finance,Property-Casualty Insurers
+BAP,Credicorp Ltd. Common Stock,27874591881.0,Finance,Commercial Banks
+NMR,Nomura Holdings Inc ADR American Depositary Shares,27765797234.0,Finance,Investment Bankers/Brokers/Service
+VRSN,VeriSign Inc. Common Stock,27663480000.0,Technology,EDP Services
+CRWV,CoreWeave Inc. Class A Common Stock,27659560590.0,Technology,Computer Software: Prepackaged Software
+FISV,Fiserv Inc. Common Stock,27614645822.0,Consumer Discretionary,Business Services
+DGX,Quest Diagnostics Incorporated Common Stock,27593883699.0,Health Care,Medical Specialities
+PPG,PPG Industries Inc. Common Stock,27588201000.0,Consumer Discretionary,Paints/Coatings
+FE,FirstEnergy Corp. Common Stock,27572689308.0,Utilities,Electric Utilities: Central
+VICI,VICI Properties Inc. Common Stock,27527139600.0,Real Estate,Real Estate Investment Trusts
+JBL,Jabil Inc. Common Stock,27427250085.0,Technology,Electrical Products
+ON,ON Semiconductor Corporation Common Stock,27295127957.0,Technology,Semiconductors
+ULTA,Ulta Beauty Inc. Common Stock,27260880785.0,Consumer Discretionary,Other Specialty Stores
+CFG,Citizens Financial Group Inc. Common Stock,27218333233.0,Finance,Major Banks
+BBDO,Banco Bradesco Sa American Depositary Shares (each representing one Common Share),27208381418.0,Finance,Major Banks
+PPL,PPL Corporation Common Stock,27196970554.0,Utilities,Electric Utilities: Central
+PHG,Koninklijke Philips N.V. NY Registry Shares,27117791273.0,Health Care,Medical Electronics
+CPAY,Corpay Inc. Common Stock,26873817275.0,Consumer Discretionary,Business Services
+ZM,Zoom Communications Inc. Class A Common Stock,26838265738.0,Technology,Computer Software: Programming Data Processing
+FCNCA,First Citizens BancShares Inc. Class A Common Stock,26745044371.0,Finance,Major Banks
+MDB,MongoDB Inc. Class A Common Stock,26618231757.0,Technology,Computer Software: Prepackaged Software
+FOXA,Fox Corporation Class A Common Stock,26464236517.0,Industrials,Broadcasting
+CPNG,Coupang Inc. Class A Common Stock,26423422019.0,Consumer Discretionary,Catalog/Specialty Distribution
+GPN,Global Payments Inc. Common Stock,26363930196.0,Consumer Discretionary,Business Services
+CRDO,Credo Technology Group Holding Ltd Ordinary Shares,26317027558.0,Technology,Semiconductors
+VRSK,Verisk Analytics Inc. Common Stock,26226436418.0,Technology,EDP Services
+ES,Eversource Energy (D/B/A) Common Stock,26197729141.0,Utilities,Electric Utilities: Central
+BIDU,Baidu Inc. ADS,26165429477.0,Technology,Computer Software: Programming Data Processing
+EXPD,Expeditors International of Washington Inc. Common Stock,26070919148.0,Industrials,Integrated Freight & Logistics
+CHD,Church & Dwight Company Inc. Common Stock,26069740143.0,Consumer Discretionary,Package Goods/Cosmetics
+DLTR,Dollar Tree Inc. Common Stock,26005559441.0,Consumer Discretionary,Department/Specialty Retail Stores
+FTI,TechnipFMC plc Ordinary Share,26001285847.0,Consumer Discretionary,Oil and Gas Field Machinery
+ROIV,Roivant Sciences Ltd. Common Shares,25924173008.0,Health Care,Biotechnology: Pharmaceutical Preparations
+TCOM,Trip.com Group Limited American Depositary Shares,25808468524.0,Consumer Discretionary,Business Services
+HPQ,HP Inc. Common Stock,25637917249.0,Technology,Computer Manufacturing
+UTHR,United Therapeutics Corporation Common Stock,25568428222.0,Health Care,Biotechnology: Pharmaceutical Preparations
+IHG,Intercontinental Hotels Group American Depositary Shares (Each representing one Ordinary Share),25255824709.0,Consumer Discretionary,Hotels/Resorts
+AER,AerCap Holdings N.V. Ordinary Shares,25224606817.0,Consumer Discretionary,Diversified Commercial Services
+DRI,Darden Restaurants Inc. Common Stock,25211704604.0,Consumer Discretionary,Restaurants
+AFRM,Affirm Holdings Inc. Class A Common Stock,24937691733.0,Finance,Finance: Consumer Services
+DOW,Dow Inc. Common Stock ,24742283581.0,Industrials,Major Chemicals
+CASY,Casey's General Stores Inc. Common Stock,24695674784.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
+RF,Regions Financial Corporation Common Stock,24680397789.0,Finance,Major Banks
+IOT,Samsara Inc. Class A Common Stock,24536858257.0,Technology,EDP Services
+INCY,Incyte Corp. Common Stock,24468052340.0,Health Care,Biotechnology: Commercial Physical & Biological Resarch
+KGC,Kinross Gold Corporation Common Stock,24229960000.0,Basic Materials,Precious Metals
+PHM,PulteGroup Inc. Common Stock,24168749933.0,Consumer Discretionary,Homebuilding
+IFF,International Flavors & Fragrances Inc. Common Stock,24144840999.0,Industrials,Major Chemicals
+Q,Qnity Electronics Inc. Common Stock,24136389606.0,Technology,Semiconductors
+TPR,Tapestry Inc. Common Stock,24121860961.0,Consumer Discretionary,Apparel
+INSM,Insmed Incorporated Common Stock,23980461577.0,Health Care,Biotechnology: Pharmaceutical Preparations
+PFG,Principal Financial Group Inc Common Stock,23958189242.0,Finance,Accident &Health Insurance
+LVS,Las Vegas Sands Corp. Common Stock,23951023081.0,Consumer Discretionary,Hotels/Resorts
+SYF,Synchrony Financial Common Stock,23922120884.0,Finance,Finance: Consumer Services
+BRO,Brown & Brown Inc. Common Stock,23842008669.0,Finance,Specialty Insurers
+STZ,Constellation Brands Inc. Common Stock,23801151166.0,Consumer Staples,Beverages (Production/Distribution)
+RBRK,Rubrik Inc. Class A Common Stock,23771599332.0,Technology,Computer Software: Prepackaged Software
+RL,Ralph Lauren Corporation Common Stock,23685727470.0,Industrials,Garments and Clothing
+ATI,ATI Inc. Common Stock,23684761903.0,Industrials,Steel/Iron Ore
+FWONK,Liberty Media Corporation Series C Common Stock,23679416408.0,Industrials,Broadcasting
+FOX,Fox Corporation Class B Common Stock,23596855887.0,Industrials,Broadcasting
+GFS,GlobalFoundries Inc. Ordinary Shares,23311245977.0,Technology,Semiconductors
+MKL,Markel Group Inc. Common Stock,23289847293.0,Finance,Property-Casualty Insurers
+LPLA,LPL Financial Holdings Inc. Common Stock,23253844174.0,Finance,Investment Bankers/Brokers/Service
+ENTG,Entegris Inc. Common Stock,23158368000.0,Industrials,Plastic Products
+ROKU,Roku Inc. Class A Common Stock,23082118059.0,Telecommunications,Cable & Other Pay Television Services
+AMRZ,Amrize Ltd Ordinary Shares,23057871361.0,Industrials,Building Materials
+PKG,Packaging Corporation of America Common Stock,23044384053.0,Consumer Discretionary,Containers/Packaging
+EIX,Edison International Common Stock,22975644966.0,Utilities,Electric Utilities: Central
+KEY,KeyCorp Common Stock,22932592625.0,Finance,Major Banks
+HUBB,Hubbell Inc Common Stock,22916668081.0,Technology,Electrical Products
+OMC,Omnicom Group Inc. Common Stock,22916458837.0,Consumer Discretionary,Advertising
+GH,Guardant Health Inc. Common Stock,22911312104.0,Health Care,Medical Specialities
+CBRS,Cerebras Systems Inc. Class A Common Stock,22891670991.0,Technology,Semiconductors
+USFD,US Foods Holding Corp. Common Stock,22887790493.0,Consumer Discretionary,Food Distributors
+RS,Reliance Inc. Common Stock,22826051033.0,Industrials,Metal Fabrications
+SW,Smurfit WestRock plc Ordinary Shares,22764294207.0,Consumer Discretionary,Containers/Packaging
+L,Loews Corporation Common Stock,22760982345.0,Finance,Property-Casualty Insurers
+TPL,Texas Pacific Land Corporation Common Stock,22758196656.0,Energy,Oil & Gas Production
+STE,STERIS plc (Ireland) Ordinary Shares,22751650669.0,Health Care,Industrial Specialties
+AMCR,Amcor plc Ordinary Shares,22664185724.0,Consumer Discretionary,Miscellaneous manufacturing industries
+TROW,T. Rowe Price Group Inc. Common Stock,22580549585.0,Finance,Investment Managers
+EFX,Equifax Inc. Common Stock,22526976167.0,Finance,Finance: Consumer Services
+SYM,Symbotic Inc. Class A Common Stock,22516767589.0,Industrials,Industrial Machinery/Components
+XPO,XPO Inc. Common Stock,22337085349.0,Consumer Discretionary,Transportation Services
+XYL,Xylem Inc. Common Stock New,22305082418.0,Industrials,Fluid Controls
+CMS,CMS Energy Corporation Common Stock,22192148730.0,Utilities,Power Generation
+BNTX,BioNTech SE American Depositary Share,21987918156.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+CIB,Grupo Cibest S.A. American Depositary Shares each representing four Preferred Shares,21940618529.0,Finance,Commercial Banks
+ARXS,Arxis Inc. Class A Common Stock,21837599468.0,Industrials,Military/Government/Technical
+FWONA,Liberty Media Corporation Series A Common Stock,21748961074.0,Industrials,Broadcasting
+LEN,Lennar Corporation Class A Common Stock,21653679754.0,Consumer Discretionary,Homebuilding
+LYB,LyondellBasell Industries NV Ordinary Shares Class A (Netherlands),21618458132.0,Industrials,Major Chemicals
+LUV,Southwest Airlines Company Common Stock,21522920625.0,Consumer Discretionary,Air Freight/Delivery Services
+NI,NiSource Inc Common Stock,21517935280.0,Utilities,Power Generation
+VTRS,Viatris Inc. Common Stock,21444191431.0,Health Care,Biotechnology: Pharmaceutical Preparations
+SOFI,SoFi Technologies Inc. Common Stock  ,21440067378.0,Finance,Finance: Consumer Services
+ONON,On Holding AG Class A Ordinary Shares,21433871606.0,Consumer Discretionary,Shoe Manufacturing
+THC,Tenet Healthcare Corporation Common Stock,21400417320.0,Health Care,Hospital/Nursing Management
+WIT,Wipro Limited Common Stock,21292632064.0,Technology,EDP Services
+ALNY,Alnylam Pharmaceuticals Inc. Common Stock,21162137008.0,Health Care,Biotechnology: Pharmaceutical Preparations
+PTC,PTC Inc. Common Stock,21083851575.0,Technology,Computer Software: Prepackaged Software
+BNJ,Brookfield Finance Inc. 4.50% Perpetual Subordinated Notes,21033767648.0,Real Estate,Building operators
+BNH,Brookfield Finance Inc. 4.625% Subordinated Notes due October 16 2080,20973455769.0,Real Estate,Building operators
+JBHT,J.B. Hunt Transport Services Inc. Common Stock,20862349984.0,Industrials,Trucking Freight/Courier Services
+BR,Broadridge Financial Solutions Inc. Common Stock,20798443895.0,Consumer Discretionary,Business Services
+FIS,Fidelity National Information Services Inc. Common Stock,20705592568.0,Consumer Discretionary,Business Services
+EXE,Expand Energy Corporation Common Stock,20661444352.0,Energy,Oil & Gas Production
+PR,Permian Resources Corporation Class A Common Stock,20570400632.0,Energy,Oil & Gas Production
+BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,20439974691.0,Utilities,Electric Utilities: Central
+FTAI,FTAI Aviation Ltd. Common Stock,20310327245.0,Industrials,Misc Corporate Leasing Services
+BEKE,KE Holdings Inc American Depositary Shares (each representing three Class A Ordinary Shares),20235432860.0,Finance,Real Estate
+SOJC,Southern Company (The) Series 2017B 5.25% Junior Subordinated Notes due December 1 2077,20163868970.0,Utilities,Electric Utilities: Central
+BBY,Best Buy Co. Inc. Common Stock,20163220886.0,Consumer Discretionary,Consumer Electronics/Video Chains
+TSN,Tyson Foods Inc. Common Stock,20080830305.0,Consumer Staples,Meat/Poultry/Fish
+GFL,GFL Environmental Inc. Subordinate voting shares no par value,20048044739.0,Utilities,Environmental Services
+SMCI,Super Micro Computer Inc. Common Stock,19998026289.0,Technology,Computer Manufacturing
+RGLD,Royal Gold Inc. Common Stock,19994926973.0,Industrials,Precious Metals
+NVT,nVent Electric plc Ordinary Shares ,19989680022.0,Industrials,Industrial Machinery/Components
+EVRG,Evergy Inc. Common Stock,19955588737.0,Utilities,Power Generation
+FTV,Fortive Corporation Common Stock ,19894555439.0,Industrials,Industrial Machinery/Components
+NRG,NRG Energy Inc. Common Stock,19890115901.0,Utilities,Electric Utilities: Central
+FDXF,FedEx Freight Holding Company Inc. Common Stock,19714378922.0,Consumer Discretionary,Air Freight/Delivery Services
+SBAC,SBA Communications Corporation Class A Common Stock,19611448015.0,Real Estate,Real Estate Investment Trusts
+AQNB,Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1 2079,19603838151.0,Utilities,Electric Utilities: Central
+FSLR,First Solar Inc. Common Stock,19566943540.0,Technology,Semiconductors
+IP,International Paper Company Common Stock,19403440953.0,Basic Materials,Paper
+BPYPM,Brookfield Property Partners L.P. 6.25% Class A Cumulative Redeemable Preferred Units Series 1,19361310856.0,Finance,Real Estate
+TOST,Toast Inc. Class A Common Stock,19316760000.0,Technology,EDP Services
+BCE,BCE Inc. Common Stock,19275308637.0,Telecommunications,Telecommunications Equipment
+APG,APi Group Corporation Common Stock,19264207921.0,Consumer Discretionary,Diversified Commercial Services
+RIVN,Rivian Automotive Inc. Class A Common Stock,19252237935.0,Industrials,Auto Manufacturing
+OVV,Ovintiv Inc. (DE),19161406000.0,Energy,Oil & Gas Production
+SSNC,SS&C Technologies Holdings Inc. Common Stock,19136114924.0,Technology,Computer Software: Prepackaged Software
+DINO,HF Sinclair Corporation Common Stock,19135304172.0,Energy,Natural Gas Distribution
+GIB,CGI Inc. Common Stock,19130791433.0,Consumer Discretionary,Professional Services
+BCH,Banco De Chile ADS,19102330055.0,Finance,Commercial Banks
+DD,DuPont de Nemours Inc. Common Stock,19081572368.0,Industrials,Major Chemicals
+LNT,Alliant Energy Corporation Common Stock,18938587829.0,Utilities,Power Generation
+SOJD,Southern Company (The) Series 2020A 4.95% Junior Subordinated Notes due January 30 2080,18920815400.0,Utilities,Electric Utilities: Central
+WWD,Woodward Inc. Common Stock,18869272697.0,Energy,Industrial Machinery/Components
+SNA,Snap-On Incorporated Common Stock,18830760731.0,Consumer Discretionary,Industrial Machinery/Components
+CDW,CDW Corporation Common Stock,18826374181.0,Consumer Discretionary,Catalog/Specialty Distribution
+J,Jacobs Solutions Inc. Common Stock,18754267027.0,Industrials,Military/Government/Technical
+PS,Pershing Square Inc. Common Stock,18648000000.0,Finance,Investment Managers
+GIS,General Mills Inc. Common Stock,18580378254.0,Consumer Staples,Packaged Foods
+ZBH,Zimmer Biomet Holdings Inc. Common Stock,18568314024.0,Health Care,Industrial Specialties
+TSCO,Tractor Supply Company Common Stock,18397927237.0,Consumer Discretionary,RETAIL: Building Materials
+BPYPP,Brookfield Property Partners L.P. 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,18395103405.0,Finance,Real Estate
+FFIV,F5 Inc. Common Stock,18378351918.0,Telecommunications,Computer Communications Equipment
+CRCL,Circle Internet Group Inc. Class A Common Stock,18299373502.0,Finance,Finance: Consumer Services
+WES,Western Midstream Partners LP Common Units Representing Limited Partner Interests,18274712248.0,Utilities,Natural Gas Distribution
+NDSN,Nordson Corporation Common Stock,18245998314.0,Industrials,Industrial Machinery/Components
+EWBC,East West Bancorp Inc. Common Stock,18243128626.0,Finance,Major Banks
+CF,CF Industries Holdings Inc. Common Stock,18210517183.0,Industrials,Agricultural Chemicals
+TPG,TPG Inc. Class A Common Stock,18208126146.0,Finance,Investment Managers
+MEDP,Medpace Holdings Inc. Common Stock,18129568564.0,Health Care,Biotechnology: Commercial Physical & Biological Resarch
+RCI,Rogers Communication Inc. Common Stock,18113753571.0,Telecommunications,Cable & Other Pay Television Services
+PAA,Plains All American Pipeline L.P. Common Units representing Limited Partner Interests,18111891028.0,Energy,Natural Gas Distribution
+BPYPO,Brookfield Property Partners L.P. 6.375% Class A Cumulative Redeemable Perpetual Preferred Units Series 2,18110196079.0,Finance,Real Estate
+BG,Bunge Limited Common Shares,18103787328.0,Consumer Staples,Packaged Foods
+LDOS,Leidos Holdings Inc. Common Stock,18090956849.0,Technology,EDP Services
+ITT,ITT Inc. Common Stock ,18051648000.0,Industrials,Fluid Controls
+BALL,Ball Corporation Common Stock,18018357511.0,Industrials,Containers/Packaging
+VIV,Telefonica Brasil S.A. American Depositary Shares (Each representing One Common Share),17943329666.0,Telecommunications,Telecommunications Equipment
+CW,Curtiss-Wright Corporation Common Stock,17879594996.0,Technology,Industrial Machinery/Components
+GEN,Gen Digital Inc. Common Stock,17733022031.0,Technology,Computer Software: Prepackaged Software
+SNX,TD SYNNEX Corporation Common Stock,17728158494.0,Technology,Retail: Computer Software & Peripheral Equipment
+KSPI,Joint Stock Company Kaspi.kz American Depository Shares,17681852296.0,,
+NTNX,Nutanix Inc. Class A Common Stock,17572140994.0,Technology,Computer Software: Prepackaged Software
+RDDT,Reddit Inc. Class A Common Stock,17565736709.0,Technology,EDP Services
+TSEM,Tower Semiconductor Ltd. Ordinary Shares,17555974920.0,Technology,Semiconductors
+NWS,News Corporation Class B Common Stock,17542877257.0,Consumer Discretionary,Newspapers/Magazines
+HST,Host Hotels & Resorts Inc. Common Stock,17518630882.0,Real Estate,Real Estate Investment Trusts
+RGA,Reinsurance Group of America Incorporated Common Stock,17462318238.0,Finance,Life Insurance
+BIP,Brookfield Infrastructure Partners LP Limited Partnership Units,17448076626.0,Consumer Discretionary,Marine Transportation
+IEX,IDEX Corporation Common Stock,17373056493.0,Industrials,Fluid Controls
+H,Hyatt Hotels Corporation Class A Common Stock,17366820764.0,Consumer Discretionary,Hotels/Resorts
+JLL,Jones Lang LaSalle Incorporated Common Stock,17325710041.0,Finance,Real Estate
+YPF,YPF Sociedad Anonima American Depositary Shares,17246765973.0,Energy,Integrated oil Companies
+ROL,Rollins Inc. Common Stock,17223971438.0,Consumer Discretionary,Diversified Commercial Services
+GPC,Genuine Parts Company Common Stock,17179318024.0,Consumer Discretionary,Automotive Aftermarket
+EXEL,Exelixis Inc. Common Stock,17112484066.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+U,Unity Software Inc. Common Stock,17106256826.0,Technology,Computer Software: Prepackaged Software
+APA,APA Corporation Common Stock,17104160718.0,Energy,Oil & Gas Production
+AS,Amer Sports Inc. Ordinary Shares,17103658759.0,Consumer Discretionary,Apparel
+ESS,Essex Property Trust Inc. Common Stock,17085470218.0,Real Estate,Real Estate Investment Trusts
+ZBRA,Zebra Technologies Corporation Class A Common Stock,17085298646.0,Industrials,Industrial Machinery/Components
+MTSI,MACOM Technology Solutions Holdings Inc. Common Stock,16968093450.0,Technology,Semiconductors
+RBA,RB Global Inc. Common Stock,16960955475.0,Consumer Discretionary,Business Services
+MGA,Magna International Inc. Common Stock,16947422135.0,Consumer Discretionary,Auto Parts:O.E.M.
+RVTY,Revvity Inc. Common Stock,16916498392.0,Industrials,Biotechnology: Laboratory Analytical Instruments
+SOJE,Southern Company (The) Series 2020C 4.20% Junior Subordinated Notes due October 15 2060,16714018804.0,Utilities,Electric Utilities: Central
+NVR,NVR Inc. Common Stock,16695614386.0,Consumer Discretionary,Homebuilding
+KIM,Kimco Realty Corporation (HC) Common Stock,16658761016.0,Real Estate,Real Estate Investment Trusts
+OWL,Blue Owl Capital Inc. Class A Common Stock,16638409192.0,Finance,Investment Managers
+PKX,POSCO HOLDINGS INC. American Depositary Shares (Each representing 1/4th of a share of Common Stock),16607441750.0,Industrials,Steel/Iron Ore
+HAS,Hasbro Inc. Common Stock,16554136034.0,Consumer Discretionary,Recreational Games/Products/Toys
+CX,Cemex S.A.B. de C.V. Sponsored ADR,16508326492.0,Industrials,Building Materials
+VNOM,Viper Energy Inc. Class A Common Stock,16422390508.0,Energy,Oil & Gas Production
+ASND,Ascendis Pharma A/S Ordinary Share,16403822222.0,Health Care,Biotechnology: Pharmaceutical Preparations
+BPYPN,Brookfield Property Partners L.P. 5.750% Class A Cumulative Redeemable Perpetual Preferred Units Series 3,16351079154.0,Finance,Real Estate
+WCC,WESCO International Inc. Common Stock,16331647148.0,Consumer Discretionary,Telecommunications Equipment
+WF,Woori Financial Group Inc. American Depositary Shares (each representing three (3) shares of Common Stock),16280526955.0,Finance,Commercial Banks
+BEN,Franklin Templeton Inc. Common Stock,16243218813.0,Finance,Investment Managers
+WMG,Warner Music Group Corp. Class A Common Stock,16200709546.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
+ALLE,Allegion plc Ordinary Shares,16166948157.0,Consumer Discretionary,Diversified Commercial Services
+CRL,Charles River Laboratories International Inc. Common Stock,16161517727.0,Health Care,Biotechnology: Commercial Physical & Biological Resarch
+JHX,James Hardie Industries plc. Ordinary Shares,16144330391.0,Industrials,Building Materials
+PAAS,Pan American Silver Corp. Common Stock,16136932560.0,Basic Materials,Precious Metals
+YUMC,Yum China Holdings Inc. Common Stock,16122929043.0,Consumer Discretionary,Restaurants
+SWK,Stanley Black & Decker Inc. Common Stock,16114985761.0,Consumer Discretionary,Industrial Machinery/Components
+MAS,Masco Corporation Common Stock,16098147792.0,Industrials,Industrial Specialties
+TYL,Tyler Technologies Inc. Common Stock,16060462125.0,Technology,Computer Software: Prepackaged Software
+NWSA,News Corporation Class A Common Stock,16045841829.0,Consumer Discretionary,Newspapers/Magazines
+LAMR,Lamar Advertising Company Class A Common Stock,16009307683.0,Real Estate,Real Estate Investment Trusts
+TLN,Talen Energy Corporation Common Stock,15954969104.0,Utilities,Electric Utilities: Central
+DT,Dynatrace Inc. Common Stock,15932687317.0,Technology,Computer Software: Prepackaged Software
+SBS,Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp American Depositary Shares (Each repstg 250 Common Shares),15930893793.0,Utilities,Water Supply
+PFGC,Performance Food Group Company Common Stock,15911154156.0,Consumer Discretionary,Food Distributors
+DUKB,Duke Energy Corporation 5.625% Junior Subordinated Debentures due 2078,15859142606.0,Utilities,Power Generation
+PNFP,Pinnacle Financial Partners Inc. Common stock,15764070605.0,Finance,Major Banks
+ICLR,ICON plc Ordinary Shares,15707021051.0,Health Care,Biotechnology: Commercial Physical & Biological Resarch
+ZTO,ZTO Express (Cayman) Inc. American Depositary Shares each representing one Class A ordinary share.,15667479103.0,Industrials,Trucking Freight/Courier Services
+FICO,Fair Isaac Corporation Common Stock,15640791291.0,Consumer Discretionary,Business Services
+CRBG,Corebridge Financial Inc. Common Stock,15619869171.0,Finance,Life Insurance
+SQM,Sociedad Quimica y Minera S.A. Common Stock,15615818963.0,Industrials,Mining & Quarrying of Nonmetallic Minerals (No Fuels)
+CLH,Clean Harbors Inc. Common Stock,15611724025.0,Industrials,Environmental Services
+MTZ,MasTec Inc. Common Stock,15559892410.0,Industrials,Water Sewer Pipeline Comm & Power Line Construction
+W,Wayfair Inc. Class A Common Stock,15496567440.0,Consumer Discretionary,Catalog/Specialty Distribution
+INVH,Invitation Homes Inc. Common Stock,15475511374.0,Finance,Real Estate
+EG,Everest Group Ltd. Common Stock,15473600289.0,Finance,Property-Casualty Insurers
+LECO,Lincoln Electric Holdings Inc. Common Shares,15461814079.0,Industrials,Industrial Machinery/Components
+EMA,Emera Incorporated Common Shares,15360000000.0,Utilities,Electric Utilities: Central
+FLUT,Flutter Entertainment plc Ordinary Shares,15356376453.0,Technology,Computer Software: Programming Data Processing
+TRMB,Trimble Inc. Common Stock,15352561192.0,Industrials,Industrial Machinery/Components
+WY,Weyerhaeuser Company Common Stock,15336123760.0,Real Estate,Real Estate Investment Trusts
+SGI,Somnigroup International Inc. Common Stock,15292487000.0,Consumer Discretionary,Home Furnishings
+DOCU,DocuSign Inc. Common Stock,15260585206.0,Technology,Computer Software: Prepackaged Software
+ULS,UL Solutions Inc. Class A Common Stock,15170628719.0,Health Care,Precision Instruments
+CSL,Carlisle Companies Incorporated Common Stock,15164568046.0,Industrials,Specialty Chemicals
+CACI,CACI International Inc. Class A Common Stock,15115153718.0,Technology,EDP Services
+TRU,TransUnion Common Stock,15109161000.0,Finance,Finance: Consumer Services
+BURL,Burlington Stores Inc. Common Stock,14999012262.0,Consumer Discretionary,Department/Specialty Retail Stores
+TXT,Textron Inc. Common Stock,14996980141.0,Industrials,Aerospace
+RBC,RBC Bearings Incorporated Common Stock,14977657065.0,Industrials,Metal Fabrications
+CHRW,C.H. Robinson Worldwide Inc. Common Stock,14922847069.0,Industrials,Integrated Freight & Logistics
+WPC,W. P. Carey Inc. REIT,14900172357.0,Real Estate,Real Estate Investment Trusts
+HTHT,H World Group Limited American Depositary Shares,14896453792.0,Consumer Discretionary,Hotels/Resorts
+BSAC,Banco Santander - Chile ADS,14882532864.0,Finance,Commercial Banks
+IT,Gartner Inc. Common Stock,14856428094.0,Consumer Discretionary,Other Consumer Services
+EQH,Equitable Holdings Inc. Common Stock,14814887619.0,Finance,Specialty Insurers
+AEG,Aegon Ltd. New York Registry Shares,14793358947.0,Finance,Life Insurance
+NBIX,Neurocrine Biosciences Inc. Common Stock,14774708458.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+MANH,Manhattan Associates Inc. Common Stock,14702432545.0,Technology,Computer Software: Prepackaged Software
+AIZ,Assurant Inc. Common Stock,14660503265.0,Finance,Property-Casualty Insurers
+HALO,Halozyme Therapeutics Inc. Common Stock,14635567100.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+CG,The Carlyle Group Inc. Common Stock,14631024686.0,Finance,Investment Managers
+CNH,CNH Industrial N.V. Common Shares,14617543564.0,Industrials,Construction/Ag Equipment/Trucks
+BBIO,BridgeBio Pharma Inc. Common Stock,14609084646.0,Health Care,Biotechnology: Pharmaceutical Preparations
+NLY,Annaly Capital Management Inc. Common Stock,14567586352.0,Real Estate,Real Estate Investment Trusts
+FUTU,Futu Holdings Limited American Depositary Shares,14458290725.0,Finance,Investment Bankers/Brokers/Service
+CHKP,Check Point Software Technologies Ltd. Ordinary Shares,14447239711.0,Technology,Computer Software: Prepackaged Software
+SOLV,Solventum Corporation Common Stock,14426461033.0,Health Care,Medical/Dental Instruments
+CRS,Carpenter Technology Corporation Common Stock,14414371674.0,Industrials,Steel/Iron Ore
+UNM,Unum Group Common Stock,14409084754.0,Finance,Accident &Health Insurance
+TU,Telus Corporation Ordinary Shares,14380450000.0,Telecommunications,Telecommunications Equipment
+APOS,Apollo Global Management Inc. 7.625% Fixed-Rate Resettable Junior Subordinated Notes due 2053,14323786916.0,Finance,Investment Managers
+ARMK,Aramark Common Stock,14299022387.0,Consumer Discretionary,Restaurants
+TEM,Tempus AI Inc. Class A Common Stock,14248527044.0,Technology,Computer Software: Programming Data Processing
+OHI,Omega Healthcare Investors Inc. Common Stock,14241611000.0,Real Estate,Real Estate Investment Trusts
+RNR,RenaissanceRe Holdings Ltd. Common Stock,14181214825.0,Finance,Property-Casualty Insurers
+AVY,Avery Dennison Corporation Common Stock,14173140435.0,Consumer Discretionary,Containers/Packaging
+GDDY,GoDaddy Inc. Class A Common Stock,14141842884.0,Technology,EDP Services
+ASTS,AST SpaceMobile Inc. Class A Common Stock,14138455057.0,Consumer Discretionary,Telecommunications Equipment
+TOL,Toll Brothers Inc. Common Stock,14130742450.0,Consumer Discretionary,Homebuilding
+GKOS,Glaukos Corporation Common Stock,14124965151.0,Health Care,Medical/Dental Instruments
+SJM,The J.M. Smucker Company Common Stock,14031225087.0,Consumer Staples,Packaged Foods
+ARCC,Ares Capital Corporation Common Stock,14025026376.0,Finance,Finance: Consumer Services
+TME,Tencent Music Entertainment Group American Depositary Shares each representing two Class A Ordinary Shares,14023489095.0,Consumer Discretionary,Broadcasting
+PAC,Grupo Aeroportuario Del Pacifico S.A. B. de C.V. Grupo Aeroportuario Del Pacifico S.A. de C.V. (each representing 10 Series B shares),14004943373.0,Consumer Discretionary,Aerospace
+PAG,Penske Automotive Group Inc. Common Stock,14002363496.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations
+BJ,BJ's Wholesale Club Holdings Inc. Common Stock,13979246964.0,Consumer Discretionary,Department/Specialty Retail Stores
+BNT,Brookfield Wealth Solutions Ltd. Class A Exchangeable Limited Voting Shares,13973510749.0,Finance,Property-Casualty Insurers
+COKE,Coca-Cola Consolidated Inc. Common Stock,13943888307.0,Consumer Staples,Beverages (Production/Distribution)
+SUI,Sun Communities Inc. Common Stock,13943117229.0,Real Estate,Real Estate Investment Trusts
+JAZZ,Jazz Pharmaceuticals plc Common Stock (Ireland),13920281892.0,Health Care,Biotechnology: Pharmaceutical Preparations
+REG,Regency Centers Corporation Common Stock,13840250942.0,Real Estate,Real Estate Investment Trusts
+NXT,Nextpower Inc. Common Stock,13827111158.0,Technology,Semiconductors
+VLYPN,Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series C,13826133705.0,Finance,Major Banks
+RPM,RPM International Inc. Common Stock,13748131782.0,Consumer Discretionary,Paints/Coatings
+MAA,Mid-America Apartment Communities Inc. Common Stock,13726636590.0,Real Estate,Real Estate Investment Trusts
+VLYPP,Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series A,13705189394.0,Finance,Major Banks
+CDE,Coeur Mining Inc. Common Stock,13692094173.0,Basic Materials,Precious Metals
+STLA,Stellantis N.V. Common Shares,13676120685.0,Industrials,Auto Manufacturing
+CART,Maplebear Inc. Common Stock,13668030506.0,Consumer Discretionary,Business Services
+EMBJ,Embraer S.A. Common Stock,13609686416.0,Industrials,Aerospace
+CET,Central Securities Corporation Common Stock,13592135232.0,Finance,Finance/Investors Services
+KEP,Korea Electric Power Corporation Common Stock,13571120588.0,Utilities,Electric Utilities: Central
+LSCC,Lattice Semiconductor Corporation Common Stock,13555369160.0,Technology,Semiconductors
+EHC,Encompass Health Corporation Common Stock,13534257751.0,Health Care,Hospital/Nursing Management
+KKRS,KKR Group Finance Co. IX LLC 4.625% Subordinated Notes due 2061,13473510371.0,Finance,Investment Managers
+DOC,Healthpeak Properties Inc. Common Stock,13431991025.0,Real Estate,Real Estate Investment Trusts
+GWRE,Guidewire Software Inc. Common Stock,13421785004.0,Technology,Computer Software: Prepackaged Software
+LOGI,Logitech International S.A. Ordinary Shares,13408943335.0,Technology,Computer peripheral equipment
+WSE,Wise Group plc Class A Ordinary Shares,13364700991.0,Industrials,Diversified Commercial Services
+JBS,JBS N.V. Class A Common Shares,13322359086.0,Consumer Staples,Meat/Poultry/Fish
+CCK,Crown Holdings Inc.,13316263533.0,Industrials,Containers/Packaging
+VLYPO,Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series B,13303874181.0,Finance,Major Banks
+MKSI,MKS Inc. Common Stock,13289554849.0,Industrials,Industrial Machinery/Components
+CHTR,Charter Communications Inc. Class A Common Stock New,13238283426.0,Telecommunications,Cable & Other Pay Television Services
+WSO,Watsco Inc. Common Stock,13188099574.0,Consumer Discretionary,Industrial Machinery/Components
+BTSG,BrightSpring Health Services Inc. Common Stock,13184720391.0,Health Care,Medical/Nursing Services
+FIVE,Five Below Inc. Common Stock,13156262744.0,Consumer Discretionary,Department/Specialty Retail Stores
+MKC,McCormick & Company Incorporated Common Stock,13135727865.0,Consumer Staples,Packaged Foods
+CNA,CNA Financial Corporation Common Stock,12967196470.0,Finance,Property-Casualty Insurers
+TIGO,Millicom International Cellular S.A. Common Stock,12964309348.0,Telecommunications,Telecommunications Equipment
+AFG,American Financial Group Inc. Common Stock,12866923879.0,Finance,Property-Casualty Insurers
+PNW,Pinnacle West Capital Corporation Common Stock,12840846942.0,Utilities,Electric Utilities: Central
+LTM,LATAM Airlines Group S.A. American Depositary Shares (each representing two thousand (2000) shares of Common Stock),12830856162.0,Consumer Discretionary,Air Freight/Delivery Services
+BSY,Bentley Systems Incorporated Class B Common Stock,12808738494.0,Technology,Computer Software: Prepackaged Software
+CSGP,CoStar Group Inc. Common Stock,12802373777.0,Finance,Real Estate
+RRC,Range Resources Corporation Common Stock,12729138366.0,Energy,Oil & Gas Production
+PEN,Penumbra Inc. Common Stock,12665418476.0,Health Care,Medical/Dental Instruments
+SWKS,Skyworks Solutions Inc. Common Stock,12663055755.0,Technology,Semiconductors
+SNN,Smith & Nephew SNATS Inc. Common Stock,12661746975.0,Health Care,Industrial Specialties
+ERIE,Erie Indemnity Company Class A Common Stock,12653267727.0,Finance,Specialty Insurers
+DKS,Dick's Sporting Goods Inc Common Stock,12648913325.0,Consumer Discretionary,Other Specialty Stores
+FMS,Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share),12629443380.0,Health Care,Misc Health and Biotechnology Services
+WTRG,Essential Utilities Inc. Common Stock,12611121206.0,Utilities,Water Supply
+SLMBP,SLM Corporation Floating Rate Non-Cumulative Preferred Stock Series B,12611004514.0,Finance,Finance: Consumer Services
+SITM,SiTime Corporation Common Stock,12566685944.0,Technology,Semiconductors
+SEIC,SEI Investments Company Common Stock,12557268601.0,Finance,Investment Bankers/Brokers/Service
+AHR,American Healthcare REIT Inc. Common Stock,12543031908.0,Real Estate,Real Estate Investment Trusts
+BAX,Baxter International Inc. Common Stock,12530173113.0,Health Care,Medical/Dental Instruments
+AR,Antero Resources Corporation Common Stock,12482007040.0,Energy,Oil & Gas Production
+AKAM,Akamai Technologies Inc. Common Stock,12458792834.0,Consumer Discretionary,Business Services
+MICC,The Magnum Ice Cream Company N.V. Ordinary Shares,12404382312.0,Consumer Staples,Specialty Foods
+HII,Huntington Ingalls Industries Inc. Common Stock,12361681022.0,Industrials,Marine Transportation
+DTM,DT Midstream Inc. Common Stock ,12341810510.0,Utilities,Natural Gas Distribution
+INIO,INNIO N.V. Ordinary Shares,12307500000.0,Consumer Discretionary,Metal Fabrications
+TXRH,Texas Roadhouse Inc. Common Stock,12286012119.0,Consumer Discretionary,Restaurants
+GL,Globe Life Inc. Common Stock,12279773136.0,Finance,Life Insurance
+IVZ,Invesco Ltd Common Stock,12260448891.0,Finance,Investment Managers
+GME,GameStop Corporation Common Stock,12203878948.0,Consumer Discretionary,Electronics Distribution
+RTO,Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares),12140908000.0,Consumer Discretionary,Other Consumer Services
+FDS,FactSet Research Systems Inc. Common Stock,12123665114.0,Technology,Computer Software: Programming Data Processing
+SATA,Strive Inc. Variable Rate Series A Perpetual Preferred Stock,12121658539.0,Finance,Finance: Consumer Services
+QXO,QXO Inc. Common Stock,12117891481.0,Consumer Discretionary,RETAIL: Building Materials
+LII,Lennox International Inc. Common Stock,12097469539.0,Industrials,Industrial Machinery/Components
+ELAN,Elanco Animal Health Incorporated Common Stock,12040886103.0,Health Care,Biotechnology: Pharmaceutical Preparations
+MLI,Mueller Industries Inc. Common Stock,12023466856.0,Industrials,Metal Fabrications
+PAYC,Paycom Software Inc. Common Stock,11990853519.0,Technology,Computer Software: Prepackaged Software
+BWXT,BWX Technologies Inc. Common Stock,11953919731.0,Industrials,Industrial Machinery/Components
+FRHC,Freedom Holding Corp. Common Stock,11947429842.0,Finance,Investment Bankers/Brokers/Service
+GNRC,Generac Holdlings Inc. Common Stock,11921645176.0,Consumer Discretionary,Metal Fabrications
+WTS,Watts Water Technologies Inc. Class A Common Stock,11859662343.0,Industrials,Metal Fabrications
+SMMT,Summit Therapeutics Inc. Common Stock ,11835950986.0,Health Care,Biotechnology: Pharmaceutical Preparations
+FIG,Figma Inc. Class A Common Stock,11832819047.0,Technology,Computer Software: Prepackaged Software
+HRL,Hormel Foods Corporation Common Stock,11816031676.0,Consumer Staples,Meat/Poultry/Fish
+CR,Crane Company Common Stock,11800277558.0,Industrials,Metal Fabrications
+RDY,Dr. Reddy's Laboratories Ltd Common Stock,11793702986.0,Health Care,Biotechnology: Pharmaceutical Preparations
+BMNR,BitMine Immersion Technologies Inc. Common Stock,11787043739.0,Finance,Finance: Consumer Services
+ELS,Equity Lifestyle Properties Inc. Common Stock,11774790487.0,Real Estate,Real Estate Investment Trusts
+EQX,Equinox Gold Corp. Common Shares,11767995006.0,Basic Materials,Precious Metals
+ALLY,Ally Financial Inc. Common Stock,11745150147.0,Finance,Major Banks
+SREA,DBA Sempra 5.750% Junior Subordinated Notes due 2079,11744855981.0,Utilities,Natural Gas Distribution
+GRAB,Grab Holdings Limited Class A Ordinary Shares,11727377899.0,Consumer Discretionary,Business Services
+SATS,Strive Inc. 15% Series A Perpetual SATS Preferred Stock,11724394100.0,Finance,Finance: Consumer Services
+SUZ,Suzano S.A. American Depositary Shares (each representing One Ordinary Share),11693087939.0,Basic Materials,Paper
+DVA,DaVita Inc. Common Stock,11683046000.0,Health Care,Misc Health and Biotechnology Services
+MAIR,Madison Air Solutions Corporation Class A Common Stock,11670067955.0,Industrials,Pollution Control Equipment
+EVR,Evercore Inc. Class A Common Stock,11662705756.0,Finance,Investment Managers
+COO,The Cooper Companies Inc. Common Stock,11656519522.0,Health Care,Ophthalmic Goods
+PINS,Pinterest Inc. Class A Common Stock,11647944230.0,Technology,Computer Software: Programming Data Processing
+HUBS,HubSpot Inc. Common Stock,11643259271.0,Technology,Computer Software: Prepackaged Software
+AGI,Alamos Gold Inc. Class A Common Shares,11619259190.0,Basic Materials,Precious Metals
+FRO,Frontline Plc Ordinary Shares,11594200059.0,Consumer Discretionary,Marine Transportation
+UHAL,U-Haul Holding Company Common Stock,11593628042.0,Consumer Discretionary,Rental/Leasing Companies
+SKM,SK Telecom Co. Ltd. Common Stock,11576444400.0,Telecommunications,Telecommunications Equipment
+UDR,UDR Inc. Common Stock,11536598212.0,Real Estate,Real Estate Investment Trusts
+IONQ,IonQ Inc. Common Stock,11518929289.0,Technology,EDP Services
+JKHY,Jack Henry & Associates Inc. Common Stock,11457702877.0,Technology,EDP Services
+AMH,American Homes 4 Rent Common Shares of Beneficial Interest,11454248414.0,Real Estate,Real Estate Investment Trusts
+GLPI,Gaming and Leisure Properties Inc. Common Stock,11444921088.0,Real Estate,Real Estate Investment Trusts
+RYAN,Ryan Specialty Holdings Inc. Class A Common Stock,11441913931.0,Finance,Specialty Insurers
+SMTC,Semtech Corporation Common Stock,11421190110.0,Technology,Semiconductors
+TECH,Bio-Techne Corp Common Stock,11395981355.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+LULU,lululemon athletica inc. Common Stock,11386207921.0,Consumer Discretionary,Apparel
+DECK,Deckers Outdoor Corporation Common Stock,11345798895.0,Consumer Discretionary,Shoe Manufacturing
+FNF,Fidelity National Financial Inc. Common Stock,11312373443.0,Finance,Specialty Insurers
+FN,Fabrinet Ordinary Shares,11276917945.0,Utilities,Telecommunications Equipment
+PNR,Pentair plc. Ordinary Share,11265234362.0,Industrials,Industrial Machinery/Components
+NYT,New York Times Company (The) Common Stock,11228780226.0,Consumer Discretionary,Newspapers/Magazines
+FHN,First Horizon Corporation Common Stock,11200092015.0,Finance,Major Banks
+BMRN,BioMarin Pharmaceutical Inc. Common Stock,11118876717.0,Health Care,Biotechnology: Pharmaceutical Preparations
+JEF,Jefferies Financial Group Inc. Common Stock,11086153378.0,Finance,Investment Bankers/Brokers/Service
+AGNC,AGNC Investment Corp. Common Stock,11069371029.0,Real Estate,Real Estate Investment Trusts
+GGG,Graco Inc. Common Stock,11065884108.0,Industrials,Fluid Controls
+RGEN,Repligen Corporation Common Stock,11055610487.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+SAIL,SailPoint Inc. Common Stock,10955794237.0,Technology,Computer Software: Prepackaged Software
+ALGN,Align Technology Inc. Common Stock,10949372389.0,Health Care,Industrial Specialties
+LI,Li Auto Inc. American Depositary Shares,10925928608.0,Industrials,Auto Manufacturing
+R,Ryder System Inc. Common Stock,10914500630.0,Consumer Discretionary,Rental/Leasing Companies
+AIT,Applied Industrial Technologies Inc. Common Stock,10899722127.0,Consumer Discretionary,Industrial Specialties
+KYMR,Kymera Therapeutics Inc. Common Stock,10885706831.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+MOH,Molina Healthcare Inc Common Stock,10881090000.0,Health Care,Medical Specialities
+CLX,Clorox Company (The) Common Stock,10872281430.0,Consumer Discretionary,Specialty Chemicals
+DKNG,DraftKings Inc. Class A Common Stock,10827662787.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
+CHYM,Chime Financial Inc. Class A Common Stock,10801033217.0,Finance,Finance: Consumer Services
+EGP,EastGroup Properties Inc. Common Stock,10800637448.0,Real Estate,Real Estate Investment Trusts
+TLK,PT Telekomunikasi Indonesia Tbk,10748250501.0,Telecommunications,Telecommunications Equipment
+GSAT,Globalstar Inc. Common Stock,10745987567.0,Consumer Discretionary,Telecommunications Equipment
+RRX,Regal Rexnord Corporation Common Stock,10716629156.0,Industrials,Industrial Machinery/Components
+ALB,Albemarle Corporation Common Stock,10686537962.0,Industrials,Major Chemicals
+GMED,Globus Medical Inc. Class A Common Stock,10668451686.0,Health Care,Medical/Dental Instruments
+PODD,Insulet Corporation Common Stock,10653498508.0,Health Care,Medical/Dental Instruments
+UHS,Universal Health Services Inc. Common Stock,10646881435.0,Health Care,Hospital/Nursing Management
+AES,The AES Corporation Common Stock,10630235587.0,Industrials,Electric Utilities: Central
+WTFC,Wintrust Financial Corporation Common Stock,10619143206.0,Finance,Major Banks
+DPZ,Domino's Pizza Inc Common Stock,10604043652.0,Consumer Discretionary,Food Distributors
+AVTR,Avantor Inc. Common Stock,10577582154.0,Industrials,Biotechnology: Laboratory Analytical Instruments
+DOCN,DigitalOcean Holdings Inc. Common Stock,10557467795.0,Technology,Computer Software: Programming Data Processing
+SCI,Service Corporation International Common Stock,10554564257.0,Consumer Discretionary,Other Consumer Services
+BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,10547523939.0,Utilities,Electric Utilities: Central
+AA,Alcoa Corporation Common Stock ,10532397973.0,Industrials,Aluminum
+FROG,JFrog Ltd. Ordinary Shares,10494174579.0,Technology,Computer Software: Prepackaged Software
+WMS,Advanced Drainage Systems Inc. Common Stock,10480588485.0,Consumer Discretionary,Containers/Packaging
+ENSG,The Ensign Group Inc. Common Stock,10446479654.0,Health Care,Hospital/Nursing Management
+UMBF,UMB Financial Corporation Common Stock,10440451269.0,Finance,Major Banks
+BAH,Booz Allen Hamilton Holding Corporation Common Stock,10439404197.0,Consumer Discretionary,Professional Services
+PSO,Pearson Plc Common Stock,10415771348.0,Consumer Discretionary,Books
+BWA,BorgWarner Inc. Common Stock,10392127605.0,Consumer Discretionary,Auto Parts:O.E.M.
+OGE,OGE Energy Corp Common Stock,10379711205.0,Utilities,Electric Utilities: Central
+QGEN,Qiagen N.V. Common Shares,10375863814.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+SF,Stifel Financial Corporation Common Stock,10369289074.0,Finance,Investment Bankers/Brokers/Service
+SSB,SouthState Bank Corporation Common Stock,10345806415.0,Finance,Major Banks
+ARW,Arrow Electronics Inc. Common Stock,10344491008.0,Technology,Electronic Components
+TTC,Toro Company (The) Common Stock,10303162062.0,Consumer Discretionary,Tools/Hardware
+SSL,Sasol Ltd. American Depositary Shares,10241112003.0,Energy,Oil & Gas Production
+TX,Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares USD1.00 par value),10235482331.0,Industrials,Steel/Iron Ore
+STRL,Sterling Infrastructure Inc. Common Stock,10232076037.0,Industrials,Military/Government/Technical
+CPT,Camden Property Trust Common Stock,10221835715.0,Real Estate,Real Estate Investment Trusts
+VSAT,ViaSat Inc. Common Stock,10209083079.0,Consumer Discretionary,Telecommunications Equipment
+BIPJ,Brookfield Infrastructure Corporation 7.250% Subordinated Notes due 2084,10200315221.0,Consumer Discretionary,Marine Transportation
+FLS,Flowserve Corporation Common Stock,10177456623.0,Industrials,Fluid Controls
+HLI,Houlihan Lokey Inc. Class A Common Stock,10165322679.0,Finance,Investment Managers
+BPOP,Popular Inc. Common Stock,10138230519.0,Finance,Major Banks
+BXP,BXP Inc. Common Stock,10133718959.0,Real Estate,Real Estate Investment Trusts
+TTEK,Tetra Tech Inc. Common Stock,10131678016.0,Consumer Discretionary,Military/Government/Technical
+KNX,Knight-Swift Transportation Holdings Inc.,10036829820.0,Industrials,Trucking Freight/Courier Services
+LFUS,Littelfuse Inc. Common Stock,10022715433.0,Energy,Electrical Products
+SYRE,Spyre Therapeutics Inc. Common Stock,9972676650.0,Health Care,Biotechnology: Pharmaceutical Preparations
+CFR,Cullen/Frost Bankers Inc. Common Stock,9967538158.0,Finance,Major Banks
+MDGL,Madrigal Pharmaceuticals Inc. Common Stock,9961459446.0,Health Care,Biotechnology: Pharmaceutical Preparations
+SIRI,SiriusXM Holdings Inc. Common Stock,9949912163.0,Consumer Discretionary,Broadcasting
+OC,Owens Corning Inc Common Stock New,9926933611.0,Industrials,Industrial Machinery/Components
+DCI,Donaldson Company Inc. Common Stock,9890611308.0,Industrials,Pollution Control Equipment
+CUBE,CubeSmart Common Shares,9890036953.0,Real Estate,Real Estate Investment Trusts
+AM,Antero Midstream Corporation Common Stock,9857861020.0,Utilities,Natural Gas Distribution
+DRS,Leonardo DRS Inc. Common Stock,9843650458.0,Industrials,Industrial Machinery/Components
+LTH,Life Time Group Holdings Inc. Common Stock,9842125414.0,Consumer Discretionary,Hotels/Resorts
+BIO,Bio-Rad Laboratories Inc. Class A Common Stock,9790450158.0,Industrials,Biotechnology: Laboratory Analytical Instruments
+AYI,Acuity Inc. Common Stock,9789128498.0,Consumer Discretionary,Building Products
+PAYP,PayPay Corporation American Depository Shares,9777946869.0,Consumer Discretionary,Business Services
+ONB,Old National Bancorp Common Stock,9747708660.0,Finance,Major Banks
+ZION,Zions Bancorporation N.A. Common Stock,9688383705.0,Finance,Major Banks
+ESTC,Elastic N.V. Ordinary Shares,9680228910.0,Technology,Computer Software: Prepackaged Software
+HMY,Harmony Gold Mining Company Limited,9679344283.0,Basic Materials,Precious Metals
+NVMI,Nova Ltd. Ordinary Shares,9662023488.0,Technology,Electronic Components
+MTCH,Match Group Inc. Common Stock,9657209939.0,Technology,Computer Software: Programming Data Processing
+HSIC,Henry Schein Inc. Common Stock,9653499468.0,Health Care,Medical Specialities
+HBM,Hudbay Minerals Inc. Ordinary Shares (Canada),9637941292.0,Basic Materials,Metal Mining
+LLYVK,Liberty Live Holdings Inc. Series C Liberty Live Group Common Stock,9635723028.0,Consumer Discretionary,Services-Misc. Amusement & Recreation
+FRT,Federal Realty Investment Trust Common Stock,9580221026.0,Real Estate,Real Estate Investment Trusts
+AMG,Affiliated Managers Group Inc. Common Stock,9578260584.0,Finance,Investment Managers
+OSCR,Oscar Health Inc. Class A Common Stock,9567995000.0,Health Care,Medical Specialities
+PCVX,Vaxcyte Inc. Common Stock,9540960765.0,Health Care,Biotechnology: Biological Products (No Diagnostic Substances)
+PCOR,Procore Technologies Inc. Common Stock,9507845499.0,Technology,Computer Software: Prepackaged Software
+CGNX,Cognex Corporation Common Stock,9489506927.0,Industrials,Industrial Machinery/Components
+SAIA,Saia Inc. Common Stock,9468061837.0,Industrials,Trucking Freight/Courier Services
+ONBPP,Old National Bancorp Depositary Shares Each Representing a 1/40th Interest in a Share of Series A Preferred Stock,9456450000.0,Finance,Major Banks
+KLAR,Klarna Group plc Ordinary Shares,9441523397.0,Finance,Finance: Consumer Services
+ONBPO,Old National Bancorp Depositary Shares Each Representing a 1/40th Interest in a Share of Series C Preferred Stock,9399711300.0,Finance,Major Banks
+ONTO,Onto Innovation Inc. Common Stock,9392810876.0,Industrials,Industrial Machinery/Components
+SOLS,Solstice Advanced Materials Inc. Common Stock ,9360875455.0,Industrials,Major Chemicals
+ALSN,Allison Transmission Holdings Inc. Common Stock,9338750317.0,Consumer Discretionary,Auto Parts:O.E.M.
+ORI,Old Republic International Corporation Common Stock,9335728554.0,Finance,Property-Casualty Insurers
+JXN,Jackson Financial Inc. Class A Common Stock ,9322184324.0,Finance,Life Insurance
+HNGE,Hinge Health Inc. Class A Common Stock,9318591275.0,Technology,EDP Services
